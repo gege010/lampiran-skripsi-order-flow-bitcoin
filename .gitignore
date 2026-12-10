@@ -1,0 +1,9 @@
+/hasil_pengujian/
+/02_data/**/*.zip
+/02_data/**/*.unduhan
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.xlsx

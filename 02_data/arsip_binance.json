@@ -1,0 +1,58 @@
+{
+  "02_data/arsip_harian/BTCUSDT-aggTrades-2026-10-15.zip": {
+    "sha256": "623df722aa8742fa6bf460c3319abc3b8e7ed4761c88002d2ca354db307db748",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-15.zip"
+  },
+  "02_data/arsip_harian/BTCUSDT-aggTrades-2026-10-16.zip": {
+    "sha256": "169d30252f40248464deeab4a7bbe0d1420190b25d38082744c05c5c6000b0b0",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-16.zip"
+  },
+  "02_data/arsip_harian/BTCUSDT-aggTrades-2026-10-20.zip": {
+    "sha256": "8bf47107d00b6a62148a99f5a62953d4b70f0ecd616b3b93ad957015cd8103bf",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-20.zip"
+  },
+  "02_data/arsip_harian/BTCUSDT-aggTrades-2026-10-21.zip": {
+    "sha256": "3adefe0c3bf271513271bae56b68cfc02121503ef3c363285881552c9d911cfc",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-21.zip"
+  },
+  "02_data/arsip_harian/BTCUSDT-aggTrades-2026-10-22.zip": {
+    "sha256": "9cac084b5e1456356429b2b318e60039a1082153e87f1b23150e1d6761a11e82",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-22.zip"
+  },
+  "02_data/arsip_harian/BTCUSDT-aggTrades-2026-10-23.zip": {
+    "sha256": "6cc56ad96e162ce75239efe8ee2a7bdd8fa8dd4eaf2dbeaa396c6e745c6b3a29",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-23.zip"
+  },
+  "02_data/arsip_harian/BTCUSDT-aggTrades-2026-10-24.zip": {
+    "sha256": "ef6728f99972572d10982d711889ae84a38ab952920c6dd88e3a358da7ab8997",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-24.zip"
+  },
+  "02_data/arsip_harian/BTCUSDT-aggTrades-2026-10-25.zip": {
+    "sha256": "119454dc20f8df2e366ac515aff9f9ab99cf896a9312158ab1f9aaefe9b3aa35",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-25.zip"
+  },
+  "02_data/arsip_harian/BTCUSDT-aggTrades-2026-10-26.zip": {
+    "sha256": "ccba13649b4e8fb1569cfe52401a9ef920f1eccfd7f2c85550bee582288746df",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-26.zip"
+  },
+  "02_data/arsip_harian/BTCUSDT-aggTrades-2026-10-27.zip": {
+    "sha256": "1989595d47684dc145664e94885c29f1790906ed7a64d9e30a0f8e3b091160f9",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-27.zip"
+  },
+  "02_data/arsip_harian/BTCUSDT-aggTrades-2026-10-28.zip": {
+    "sha256": "542292cffa36b2038807bb88bcc247daca5dda37256028cc8e64dd09419ed53a",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-28.zip"
+  },
+  "02_data/arsip_harian/BTCUSDT-aggTrades-2026-10-29.zip": {
+    "sha256": "b52807d4a375e2cc8b84d902e725f4dbb9c0a008ee5602d831f061f5ce228b97",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-29.zip"
+  },
+  "02_data/arsip_latihan/BTCUSDT-15m-2026-10-12.zip": {
+    "sha256": "dad300d2a682c2889d6d478eb6ce8afffde6d817c949398d10d81b467127aef5",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-10-12.zip"
+  },
+  "02_data/arsip_latihan/BTCUSDT-aggTrades-2026-10-12.zip": {
+    "sha256": "c46e1c102b05f3a33ca6fb6b449f7213c07bc7e0ec5c8cf1d213f78c29eff579",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-12.zip"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "status": 200,
+  "body": {
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "message": {
+          "content": "{\"label\": \"akumulasi\"}"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 10,
+      "estimated_cost": 0.00037614,
+      "prompt_tokens": 16607,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 13824
+      },
+      "total_tokens": 16617
+    }
+  }
+}
