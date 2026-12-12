@@ -5,7 +5,7 @@ Repositori ini berisi data, kode, dan jawaban model yang dipakai dalam skripsi b
 > **Perbandingan *Zero-Shot* dan *Five-Shot Prompting* pada Model DeepSeek-V4-Flash untuk Klasifikasi Pola *Order Flow* Bitcoin**
 > Anugerah Gabriel Hutajulu — Sistem Informasi, Fakultas Ilmu Komputer, Universitas Brawijaya
 
-Dengan repositori ini, siapa pun bisa menghitung ulang semua angka hasil skripsi di komputernya sendiri. Nomor bab, tabel, dan gambar di bawah mengikuti naskah Revisi 56.
+Dengan repositori ini, siapa pun bisa menghitung ulang semua angka hasil skripsi di komputernya sendiri. Nomor bab, tabel, dan gambar di bawah mengikuti naskah Revisi 57.
 
 ## Gambaran singkat penelitian
 
@@ -108,5 +108,5 @@ python jalankan_alur_penelitian.py --grafik
 
 - Repositori ini tidak mengirim permintaan baru ke model. Ke-50 permintaan disusun ulang oleh tahap 08 dan dicocokkan dengan permintaan asli. Pengaturannya: `temperature = 0`, `reasoning_effort = "none"`, dan `max_tokens = 64`. Mengirim ulang permintaan memerlukan kunci API DeepInfra. Hasilnya pun bisa berbeda, karena layanan model, *cache*, dan tarif dapat berubah. Angka skripsi selalu memakai jawaban 24 November 2026.
 - Biaya yang dicantumkan adalah perkiraan dari layanan DeepInfra, bukan tagihan akhir.
-- Lampiran D naskah merujuk commit [`3267f32`](https://github.com/gege010/lampiran-skripsi-order-flow-bitcoin/commit/3267f320d23c3849a7e9f65a2c6e9b2b625e89bc). Commit sesudahnya hanya memperjelas dokumentasi; perhitungannya tidak berubah.
+- Versi pertama lampiran ada pada commit [`3267f32`](https://github.com/gege010/lampiran-skripsi-order-flow-bitcoin/commit/3267f320d23c3849a7e9f65a2c6e9b2b625e89bc). Versi sesudahnya hanya memperjelas dokumentasi; data, kode perhitungan, dan hasilnya sama.
 - Sumber data, atribusi, dan lisensi dijelaskan di [SUMBER_DATA.md](SUMBER_DATA.md).
