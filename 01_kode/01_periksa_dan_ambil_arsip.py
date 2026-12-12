@@ -1,4 +1,9 @@
-"""Periksa sumber lampiran, dan unduh arsip Binance untuk pengolahan ulang."""
+"""Tahap 01 — periksa keutuhan berkas lampiran; dengan --dari-arsip, unduh dan periksa arsip Binance.
+
+Masukan : 02_data/arsip_binance.json (tautan resmi dan SHA-256), berkas di 05_bukti.
+Keluaran: tidak ada berkas; berhenti bila ada SHA-256 yang berbeda.
+Skripsi : Subbab 4.3.1 dan Lampiran A.
+"""
 
 import argparse
 from hashlib import file_digest

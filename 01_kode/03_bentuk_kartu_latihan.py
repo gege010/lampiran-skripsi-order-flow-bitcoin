@@ -1,4 +1,9 @@
-"""Bangun kandidat latihan R01–R05; workbook memakai R01–R04 dari aggTrades 12 Oktober dan cocokkan agregasi dengan 96 kline."""
+"""Tahap 03 (hanya --dari-arsip) — bentuk kandidat kartu latihan R01–R05 dari aggTrades 12 Oktober 2026.
+
+Masukan : arsip aggTrades dan kline 15 menit 12 Oktober 2026 (diunduh tahap 01).
+Keluaran: fitur_kandidat_latihan.json. Instrumen memakai R01–R04.
+Skripsi : Subbab 4.3.1 dan 4.4.1.
+"""
 from lokasi import DATA, HASIL
 import csv
 import hashlib

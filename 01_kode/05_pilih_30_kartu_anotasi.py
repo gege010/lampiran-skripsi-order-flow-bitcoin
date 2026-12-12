@@ -1,4 +1,9 @@
-"""Pilih 10 kartu per strata, urutkan secara kronologis, dan tetapkan ID U01–U30."""
+"""Tahap 05 (hanya --dari-arsip) — pilih 10 kartu per strata, urutkan menurut waktu, beri ID U01–U30.
+
+Masukan : keluaran tahap 04.
+Keluaran: manifest_30_kartu.json dan fitur_30_kartu_anotasi.json; dicocokkan dengan 05_bukti/rujukan.
+Skripsi : Subbab 4.3.3, Gambar 4.3–4.4, Tabel 4.3.
+"""
 from lokasi import HASIL
 import json
 import random

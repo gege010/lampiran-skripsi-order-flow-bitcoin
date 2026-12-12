@@ -1,4 +1,9 @@
-"""Agregasi fitur per menit dan rekonstruksi 217 jendela antara dengan seed awal."""
+"""Tahap 04 (hanya --dari-arsip) — agregasi transaksi per menit dan bentuk 217 jendela kandidat.
+
+Masukan : arsip aggTrades 15–16 dan 20–29 Oktober 2026 (diunduh tahap 01).
+Keluaran: fitur_217_jendela.json dan manifest_217_jendela.json.
+Skripsi : Subbab 4.3.2–4.3.3, Gambar 4.2–4.3, Tabel 4.4.
+"""
 from lokasi import DATA, HASIL
 import csv, hashlib, io, json, random, zipfile
 from datetime import datetime, timezone

@@ -1,9 +1,11 @@
-"""Analisis tambahan Bab 4-5: interval Wilson, biaya per klasifikasi benar, penerapan
-mekanis kriteria Tabel 4.6 (Tabel 5.8), sensitivitas McNemar pada pembacaan langsung,
-dan strata 190 jendela evaluasi (Gambar 4.4) bila arsip transaksi tersedia.
+"""Tahap 12 — analisis tambahan Bab 4–5 tanpa pemanggilan API.
 
-Masukan dibaca dari folder keluaran yang sama dengan skrip 05, 07, dan 10. Tidak ada
-pemanggilan API. Bagian strata dilewati bila arsip harian 20-29 Oktober 2026 tidak ada.
+Masukan : keluaran tahap 05, 07, dan 10; arsip harian 20–29 Oktober 2026 untuk bagian strata
+          (dilewati bila arsip belum diunduh dengan --dari-arsip).
+Keluaran: analisis_tambahan.json (interval Wilson, biaya per klasifikasi benar, McNemar pembacaan
+          langsung), tabel_5_8_aturan_tertulis.csv dan aturan_tertulis_per_kartu.json (kriteria
+          Tabel 4.5 diterapkan mekanis), strata_190_jendela.json (Gambar 4.4).
+Skripsi : Subbab 4.3.3, Gambar 4.4, Subbab 5.1–5.2, Tabel 5.8.
 """
 from lokasi import DATA, HASIL, baca, simpan
 from collections import Counter
@@ -28,8 +30,8 @@ def wilson(benar, n, z=Z95):
 
 
 def aturan(kartu, ketat=True):
-    """Kriteria Tabel 4.6 diterapkan apa adanya pada 60 baris konteks dan 15 baris target.
-    Mode ketat mensyaratkan arah delta pada jalur kedua akumulasi/distribusi (Tabel 4.6);
+    """Kriteria Tabel 4.5 diterapkan apa adanya pada 60 baris konteks dan 15 baris target.
+    Mode ketat mensyaratkan arah delta pada jalur kedua akumulasi/distribusi (Tabel 4.5);
     mode longgar mengikuti instruksi sistem yang tidak mensyaratkannya."""
     m = kartu["minute"]
     konteks, target = m[:60], m[60:]

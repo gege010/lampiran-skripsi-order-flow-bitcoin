@@ -1,4 +1,10 @@
-"""Baca ulang respons historis dan susun keluaran Bab 5 serta Lampiran C."""
+"""Tahap 10 — baca label dari 50 respons 24 November 2026, lalu hitung kinerja, McNemar, token, dan biaya.
+
+Masukan : 05_bukti/pengujian_model/respons dan keluaran tahap 07–08.
+Keluaran: ringkasan_pengujian.json, hasil_parser_ketat.json, hasil_parser_normalisasi.json,
+          tabel_5_2 … tabel_5_7 dan tabel_c_1 (CSV), sesuai nomor tabel pada skripsi.
+Skripsi : Subbab 4.6.2–4.6.4, Algoritme 4.3, Bab 5, Lampiran C.
+"""
 from collections import Counter, defaultdict
 import csv
 from decimal import Decimal

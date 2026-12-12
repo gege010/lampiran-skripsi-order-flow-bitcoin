@@ -1,4 +1,10 @@
-"""Susun 50 payload dan cocokkan isinya dengan preflight sebelum pemanggilan model."""
+"""Tahap 08 — susun 50 permintaan (25 target × zero-shot dan five-shot).
+
+Masukan : 05_bukti/rujukan/pedoman.txt, fitur_30_kartu_anotasi.json, label mayoritas tahap 07.
+          Contoh berlabel: U01, U05, U06, U07, U09.
+Keluaran: permintaan_dan_label_rujukan.json; berhenti bila berbeda dari permintaan 24 November 2026.
+Skripsi : Subbab 4.5.2–4.5.5, Tabel 4.7–4.9, Algoritme 4.2.
+"""
 import csv
 import json
 from lokasi import HASIL, LABELS, RUJUKAN, baca, cocok_json, simpan

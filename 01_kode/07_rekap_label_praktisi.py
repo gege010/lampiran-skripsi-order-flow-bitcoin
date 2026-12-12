@@ -1,4 +1,9 @@
-"""Hitung suara mayoritas dan Fleiss' Kappa dari jumlah suara per kartu."""
+"""Tahap 07 — label mayoritas dan Fleiss' Kappa dari jumlah suara tiga praktisi per kartu.
+
+Masukan : 05_bukti/rujukan/jumlah_suara_per_kartu.csv.
+Keluaran: ringkasan_anotasi.json dan tabel_5_1_fleiss_kappa.csv (Kappa 761/881 ≈ 0,864).
+Skripsi : Subbab 4.4.4–4.4.5, Algoritme 4.1, Tabel 5.1, Tabel B.1.
+"""
 
 from collections import Counter
 import csv

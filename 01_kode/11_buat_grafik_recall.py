@@ -1,4 +1,9 @@
-"""Buat kembali Gambar 5.1 dari label hasil normalisasi."""
+"""Tahap 11 (opsi --grafik) — buat ulang Gambar 5.1 (recall per kelas) dengan Matplotlib.
+
+Masukan : hasil_parser_normalisasi.json dari tahap 10.
+Keluaran: gambar_5_1_recall_per_kelas.png.
+Skripsi : Subbab 5.1.3, Gambar 5.1.
+"""
 from lokasi import HASIL
 from pathlib import Path
 import json
