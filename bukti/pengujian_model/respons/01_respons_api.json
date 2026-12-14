@@ -1,0 +1,35 @@
+{
+  "body": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"label\":\"tidak dapat dinilai\"}",
+          "name": null,
+          "reasoning_content": null,
+          "role": "assistant",
+          "tool_calls": []
+        }
+      }
+    ],
+    "created": 1795496082,
+    "id": "chatcmpl-RiJvQq3QCyXj3cZ6Fu0bRNkt",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "object": "chat.completion",
+    "service_tier": "default",
+    "usage": {
+      "completion_tokens": 10,
+      "estimated_cost": 0.00019722,
+      "prompt_tokens": 3257,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3267
+    }
+  },
+  "elapsed_seconds": 1.4863053999997646,
+  "status": 200
+}

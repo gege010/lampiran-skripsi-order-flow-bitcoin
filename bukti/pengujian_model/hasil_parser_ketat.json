@@ -1,0 +1,852 @@
+[
+  {
+    "id": "U02",
+    "strategy": "zero",
+    "reference": "distribusi",
+    "prediction": "tidak dapat dinilai",
+    "usage": {
+      "completion_tokens": 10,
+      "estimated_cost": 0.00019722,
+      "prompt_tokens": 3257,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3267
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U02",
+    "strategy": "five",
+    "reference": "distribusi",
+    "prediction": "netral",
+    "usage": {
+      "completion_tokens": 8,
+      "estimated_cost": 0.0009976800000000001,
+      "prompt_tokens": 16604,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      },
+      "total_tokens": 16612
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U03",
+    "strategy": "five",
+    "reference": "netral",
+    "prediction": "netral",
+    "usage": {
+      "completion_tokens": 8,
+      "estimated_cost": 0.0009749400000000001,
+      "prompt_tokens": 16609,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 16617
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U03",
+    "strategy": "zero",
+    "reference": "netral",
+    "prediction": "netral",
+    "usage": {
+      "completion_tokens": 7,
+      "estimated_cost": 0.00017394000000000003,
+      "prompt_tokens": 3262,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3269
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U04",
+    "strategy": "zero",
+    "reference": "netral",
+    "prediction": "netral",
+    "usage": {
+      "completion_tokens": 7,
+      "estimated_cost": 0.00017382,
+      "prompt_tokens": 3260,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3267
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U04",
+    "strategy": "five",
+    "reference": "netral",
+    "prediction": "akumulasi",
+    "usage": {
+      "completion_tokens": 10,
+      "estimated_cost": 0.00037614,
+      "prompt_tokens": 16607,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 13824
+      },
+      "total_tokens": 16617
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U08",
+    "strategy": "five",
+    "reference": "distribusi",
+    "prediction": "netral",
+    "usage": {
+      "completion_tokens": 8,
+      "estimated_cost": 0.00037578,
+      "prompt_tokens": 16607,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 13824
+      },
+      "total_tokens": 16615
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U08",
+    "strategy": "zero",
+    "reference": "distribusi",
+    "prediction": null,
+    "usage": {
+      "completion_tokens": 11,
+      "estimated_cost": 0.00017454000000000002,
+      "prompt_tokens": 3260,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3271
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U10",
+    "strategy": "zero",
+    "reference": "akumulasi",
+    "prediction": "akumulasi",
+    "usage": {
+      "completion_tokens": 9,
+      "estimated_cost": 0.00017424,
+      "prompt_tokens": 3261,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3270
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U10",
+    "strategy": "five",
+    "reference": "akumulasi",
+    "prediction": "akumulasi",
+    "usage": {
+      "completion_tokens": 10,
+      "estimated_cost": 0.0003762,
+      "prompt_tokens": 16608,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 13824
+      },
+      "total_tokens": 16618
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U11",
+    "strategy": "five",
+    "reference": "netral",
+    "prediction": "netral",
+    "usage": {
+      "completion_tokens": 8,
+      "estimated_cost": 0.00037578,
+      "prompt_tokens": 16607,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 13824
+      },
+      "total_tokens": 16615
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U11",
+    "strategy": "zero",
+    "reference": "netral",
+    "prediction": null,
+    "usage": {
+      "completion_tokens": 11,
+      "estimated_cost": 0.00017454000000000002,
+      "prompt_tokens": 3260,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3271
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U12",
+    "strategy": "zero",
+    "reference": "akumulasi",
+    "prediction": null,
+    "usage": {
+      "completion_tokens": 14,
+      "estimated_cost": 0.00017496000000000002,
+      "prompt_tokens": 3258,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3272
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U12",
+    "strategy": "five",
+    "reference": "akumulasi",
+    "prediction": "akumulasi",
+    "usage": {
+      "completion_tokens": 10,
+      "estimated_cost": 0.00037601999999999997,
+      "prompt_tokens": 16605,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 13824
+      },
+      "total_tokens": 16615
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U13",
+    "strategy": "five",
+    "reference": "akumulasi",
+    "prediction": "akumulasi",
+    "usage": {
+      "completion_tokens": 10,
+      "estimated_cost": 0.00037608000000000004,
+      "prompt_tokens": 16606,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 13824
+      },
+      "total_tokens": 16616
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U13",
+    "strategy": "zero",
+    "reference": "akumulasi",
+    "prediction": null,
+    "usage": {
+      "completion_tokens": 14,
+      "estimated_cost": 0.00017502000000000001,
+      "prompt_tokens": 3259,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3273
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U14",
+    "strategy": "zero",
+    "reference": "distribusi",
+    "prediction": null,
+    "usage": {
+      "completion_tokens": 12,
+      "estimated_cost": 0.00017466,
+      "prompt_tokens": 3259,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3271
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U14",
+    "strategy": "five",
+    "reference": "distribusi",
+    "prediction": "distribusi",
+    "usage": {
+      "completion_tokens": 9,
+      "estimated_cost": 0.0003759,
+      "prompt_tokens": 16606,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 13824
+      },
+      "total_tokens": 16615
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U15",
+    "strategy": "five",
+    "reference": "akumulasi",
+    "prediction": "akumulasi",
+    "usage": {
+      "completion_tokens": 10,
+      "estimated_cost": 0.00037608000000000004,
+      "prompt_tokens": 16606,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 13824
+      },
+      "total_tokens": 16616
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U15",
+    "strategy": "zero",
+    "reference": "akumulasi",
+    "prediction": null,
+    "usage": {
+      "completion_tokens": 11,
+      "estimated_cost": 0.00017448000000000002,
+      "prompt_tokens": 3259,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3270
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U16",
+    "strategy": "zero",
+    "reference": "netral",
+    "prediction": null,
+    "usage": {
+      "completion_tokens": 11,
+      "estimated_cost": 0.00017454000000000002,
+      "prompt_tokens": 3260,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3271
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U16",
+    "strategy": "five",
+    "reference": "netral",
+    "prediction": "distribusi",
+    "usage": {
+      "completion_tokens": 9,
+      "estimated_cost": 0.00037596000000000005,
+      "prompt_tokens": 16607,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 13824
+      },
+      "total_tokens": 16616
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U17",
+    "strategy": "five",
+    "reference": "akumulasi",
+    "prediction": "akumulasi",
+    "usage": {
+      "completion_tokens": 10,
+      "estimated_cost": 0.0003762,
+      "prompt_tokens": 16608,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 13824
+      },
+      "total_tokens": 16618
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U17",
+    "strategy": "zero",
+    "reference": "akumulasi",
+    "prediction": null,
+    "usage": {
+      "completion_tokens": 13,
+      "estimated_cost": 0.00017496000000000005,
+      "prompt_tokens": 3261,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3274
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U18",
+    "strategy": "zero",
+    "reference": "netral",
+    "prediction": null,
+    "usage": {
+      "completion_tokens": 12,
+      "estimated_cost": 0.00017472,
+      "prompt_tokens": 3260,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3272
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U18",
+    "strategy": "five",
+    "reference": "netral",
+    "prediction": "netral",
+    "usage": {
+      "completion_tokens": 8,
+      "estimated_cost": 0.00037578,
+      "prompt_tokens": 16607,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 13824
+      },
+      "total_tokens": 16615
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U19",
+    "strategy": "five",
+    "reference": "akumulasi",
+    "prediction": "akumulasi",
+    "usage": {
+      "completion_tokens": 10,
+      "estimated_cost": 0.00037608000000000004,
+      "prompt_tokens": 16606,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 13824
+      },
+      "total_tokens": 16616
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U19",
+    "strategy": "zero",
+    "reference": "akumulasi",
+    "prediction": null,
+    "usage": {
+      "completion_tokens": 13,
+      "estimated_cost": 0.00017484000000000003,
+      "prompt_tokens": 3259,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3272
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U20",
+    "strategy": "zero",
+    "reference": "distribusi",
+    "prediction": null,
+    "usage": {
+      "completion_tokens": 11,
+      "estimated_cost": 0.00017454000000000002,
+      "prompt_tokens": 3260,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3271
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U20",
+    "strategy": "five",
+    "reference": "distribusi",
+    "prediction": "distribusi",
+    "usage": {
+      "completion_tokens": 9,
+      "estimated_cost": 0.00037596000000000005,
+      "prompt_tokens": 16607,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 13824
+      },
+      "total_tokens": 16616
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U21",
+    "strategy": "five",
+    "reference": "distribusi",
+    "prediction": "distribusi",
+    "usage": {
+      "completion_tokens": 9,
+      "estimated_cost": 0.00037584,
+      "prompt_tokens": 16605,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 13824
+      },
+      "total_tokens": 16614
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U21",
+    "strategy": "zero",
+    "reference": "distribusi",
+    "prediction": null,
+    "usage": {
+      "completion_tokens": 11,
+      "estimated_cost": 0.00017442000000000003,
+      "prompt_tokens": 3258,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3269
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U22",
+    "strategy": "zero",
+    "reference": "akumulasi",
+    "prediction": null,
+    "usage": {
+      "completion_tokens": 14,
+      "estimated_cost": 0.00017502000000000001,
+      "prompt_tokens": 3259,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3273
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U22",
+    "strategy": "five",
+    "reference": "akumulasi",
+    "prediction": "akumulasi",
+    "usage": {
+      "completion_tokens": 10,
+      "estimated_cost": 0.00037608000000000004,
+      "prompt_tokens": 16606,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 13824
+      },
+      "total_tokens": 16616
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U23",
+    "strategy": "five",
+    "reference": "akumulasi",
+    "prediction": "akumulasi",
+    "usage": {
+      "completion_tokens": 10,
+      "estimated_cost": 0.00037608000000000004,
+      "prompt_tokens": 16606,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 13824
+      },
+      "total_tokens": 16616
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U23",
+    "strategy": "zero",
+    "reference": "akumulasi",
+    "prediction": null,
+    "usage": {
+      "completion_tokens": 14,
+      "estimated_cost": 0.00017502000000000001,
+      "prompt_tokens": 3259,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3273
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U24",
+    "strategy": "zero",
+    "reference": "netral",
+    "prediction": null,
+    "usage": {
+      "completion_tokens": 11,
+      "estimated_cost": 0.00017460000000000004,
+      "prompt_tokens": 3261,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3272
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U24",
+    "strategy": "five",
+    "reference": "netral",
+    "prediction": "akumulasi",
+    "usage": {
+      "completion_tokens": 10,
+      "estimated_cost": 0.0003762,
+      "prompt_tokens": 16608,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 13824
+      },
+      "total_tokens": 16618
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U25",
+    "strategy": "five",
+    "reference": "distribusi",
+    "prediction": "netral",
+    "usage": {
+      "completion_tokens": 8,
+      "estimated_cost": 0.00037578,
+      "prompt_tokens": 16607,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 13824
+      },
+      "total_tokens": 16615
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U25",
+    "strategy": "zero",
+    "reference": "distribusi",
+    "prediction": null,
+    "usage": {
+      "completion_tokens": 12,
+      "estimated_cost": 0.00017472,
+      "prompt_tokens": 3260,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3272
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U26",
+    "strategy": "zero",
+    "reference": "akumulasi",
+    "prediction": null,
+    "usage": {
+      "completion_tokens": 14,
+      "estimated_cost": 0.0001752,
+      "prompt_tokens": 3262,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3276
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U26",
+    "strategy": "five",
+    "reference": "akumulasi",
+    "prediction": "akumulasi",
+    "usage": {
+      "completion_tokens": 10,
+      "estimated_cost": 0.00037626,
+      "prompt_tokens": 16609,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 13824
+      },
+      "total_tokens": 16619
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U27",
+    "strategy": "five",
+    "reference": "akumulasi",
+    "prediction": "akumulasi",
+    "usage": {
+      "completion_tokens": 10,
+      "estimated_cost": 0.00037608000000000004,
+      "prompt_tokens": 16606,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 13824
+      },
+      "total_tokens": 16616
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U27",
+    "strategy": "zero",
+    "reference": "akumulasi",
+    "prediction": null,
+    "usage": {
+      "completion_tokens": 11,
+      "estimated_cost": 0.00017448000000000002,
+      "prompt_tokens": 3259,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3270
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U28",
+    "strategy": "zero",
+    "reference": "netral",
+    "prediction": "akumulasi",
+    "usage": {
+      "completion_tokens": 9,
+      "estimated_cost": 0.00017406000000000002,
+      "prompt_tokens": 3258,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3267
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U28",
+    "strategy": "five",
+    "reference": "netral",
+    "prediction": "akumulasi",
+    "usage": {
+      "completion_tokens": 10,
+      "estimated_cost": 0.00037601999999999997,
+      "prompt_tokens": 16605,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 13824
+      },
+      "total_tokens": 16615
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U29",
+    "strategy": "five",
+    "reference": "distribusi",
+    "prediction": "distribusi",
+    "usage": {
+      "completion_tokens": 9,
+      "estimated_cost": 0.0003759,
+      "prompt_tokens": 16606,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 13824
+      },
+      "total_tokens": 16615
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U29",
+    "strategy": "zero",
+    "reference": "distribusi",
+    "prediction": null,
+    "usage": {
+      "completion_tokens": 11,
+      "estimated_cost": 0.00017448000000000002,
+      "prompt_tokens": 3259,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3270
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U30",
+    "strategy": "zero",
+    "reference": "distribusi",
+    "prediction": null,
+    "usage": {
+      "completion_tokens": 16,
+      "estimated_cost": 0.00017532000000000002,
+      "prompt_tokens": 3258,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3274
+    },
+    "estimated_cost": null
+  },
+  {
+    "id": "U30",
+    "strategy": "five",
+    "reference": "distribusi",
+    "prediction": "distribusi",
+    "usage": {
+      "completion_tokens": 9,
+      "estimated_cost": 0.00037584,
+      "prompt_tokens": 16605,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 13824
+      },
+      "total_tokens": 16614
+    },
+    "estimated_cost": null
+  }
+]

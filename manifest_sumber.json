@@ -1,71 +1,277 @@
 {
-  "02_data/arsip_binance.json": "96cb1f2b9e27a7b36610d3f71000ba9f26940df543660d0845e1791a692e6c3a",
-  "02_data/arsip_harian/BTCUSDT-aggTrades-2026-10-15.zip.CHECKSUM": "f562e88f2d9fc18acf32242e84e96aa2ee5988f20b9d08fcf7a4042c4b904e06",
-  "02_data/arsip_harian/BTCUSDT-aggTrades-2026-10-16.zip.CHECKSUM": "0493a3d8a747e989a513902807f1e543bce26045e8b067795bf8a7c1c5c8b67c",
-  "02_data/arsip_harian/BTCUSDT-aggTrades-2026-10-20.zip.CHECKSUM": "bf0071f334c03e003a2da6e5bcb8e39deace73fb043638bdeed35cd8fda206e8",
-  "02_data/arsip_harian/BTCUSDT-aggTrades-2026-10-21.zip.CHECKSUM": "4ac3473c48c78a9f83b9b18a67bf82bbcfee20df68e01b9339868bc0c2d9d144",
-  "02_data/arsip_harian/BTCUSDT-aggTrades-2026-10-22.zip.CHECKSUM": "af9353a401cda4f5a5acfd0f73ccb35ae9142db18b486feb41b23e427723feb6",
-  "02_data/arsip_harian/BTCUSDT-aggTrades-2026-10-23.zip.CHECKSUM": "fd836cee95032c4e5fdb16bab0d65221a1ee1e48279c5760e859ec60e14d3903",
-  "02_data/arsip_harian/BTCUSDT-aggTrades-2026-10-24.zip.CHECKSUM": "241b420485c1fbe44ea76fa925a1e6b969cad3d60b80db53a5abf7f8e880482a",
-  "02_data/arsip_harian/BTCUSDT-aggTrades-2026-10-25.zip.CHECKSUM": "4fbda3b7aa6f31e0b0a5cc4a5cbfd49e7ae67e9ca3ca48edbea17ff162235f54",
-  "02_data/arsip_harian/BTCUSDT-aggTrades-2026-10-26.zip.CHECKSUM": "fe127ac4ae9fd0ec533294dcc5a55b223c12078663a6bc4f5f2a6e9446b78116",
-  "02_data/arsip_harian/BTCUSDT-aggTrades-2026-10-27.zip.CHECKSUM": "6139aae61355f2e18d1271ccb3576fd7a3ba0a2f3ade4bce40f6d615e72634ba",
-  "02_data/arsip_harian/BTCUSDT-aggTrades-2026-10-28.zip.CHECKSUM": "b40581dfabfac19851de38f043848951f44996c6b0374fa85775fbc108fb529b",
-  "02_data/arsip_harian/BTCUSDT-aggTrades-2026-10-29.zip.CHECKSUM": "c88e7f36d34d1df31bf42fb663c8e055cc990adf097f43b1832c049a0613bd9a",
-  "02_data/arsip_latihan/BTCUSDT-15m-2026-10-12.zip.CHECKSUM": "f990daf25fbe8e6277199dafdaadf6b7b1c582a952b1418e59aec553fcd51e2b",
-  "02_data/arsip_latihan/BTCUSDT-aggTrades-2026-10-12.zip.CHECKSUM": "2a99f2cb8df0f3550aa54b50ca98ec0a5aed66e612965e92ae2d4ce72deb4de6",
-  "05_bukti/pengujian_model/respons/01_respons_api.json": "e21111d8c822984ea0ae2a178a5aff285006cae5bd195c2f9d2b57c1096d9fb4",
-  "05_bukti/pengujian_model/respons/02_respons_api.json": "98e93ba8b095265673a7a6c5188d58196909d72f9ea95407f4c604969d087eac",
-  "05_bukti/pengujian_model/respons/03_respons_api.json": "6f91a7e74d9ac5f26f72ce89b4176d716aae5eeb3d6ea4fb16f60873e880ddc3",
-  "05_bukti/pengujian_model/respons/04_respons_api.json": "5081eaec4f3afd9e827921d363c580af6a530495abb5a2da7f856fb4d66923b4",
-  "05_bukti/pengujian_model/respons/05_respons_api.json": "0a7c617d059f92daa4c25a2c90c5ed9d0592158a4368c52cb0ebf556b630f2c3",
-  "05_bukti/pengujian_model/respons/06_respons_api.json": "ad52ba57822dafe16848476de59d12e8043330a9a3a6560fb3da6d65040c4889",
-  "05_bukti/pengujian_model/respons/07_respons_api.json": "39ea9240f1570d19f8ddd011b6066b863ffdc18df2e902b219278a807488e1ca",
-  "05_bukti/pengujian_model/respons/08_respons_api.json": "04d1d39c712a17aed7a47d2dfce6a52634ac0e0bfff0cac44adb75c2106e0358",
-  "05_bukti/pengujian_model/respons/09_respons_api.json": "331ae0e5fd6979a56a37a8ad3d1d3e1f0e517572127c70b7e2f1e3bb177c2195",
-  "05_bukti/pengujian_model/respons/10_respons_api.json": "c988af2ba136d0a18263ed055cde6859967c5ccfbe35e2d8390d9d1eedb98316",
-  "05_bukti/pengujian_model/respons/11_respons_api.json": "39ea9240f1570d19f8ddd011b6066b863ffdc18df2e902b219278a807488e1ca",
-  "05_bukti/pengujian_model/respons/12_respons_api.json": "04d1d39c712a17aed7a47d2dfce6a52634ac0e0bfff0cac44adb75c2106e0358",
-  "05_bukti/pengujian_model/respons/13_respons_api.json": "7a5e1b76e41ae5caf36b6c497d0364a77bc31646ea3b61840af63e364bfc23df",
-  "05_bukti/pengujian_model/respons/14_respons_api.json": "cb4588a37d4db0d01fcfd6e2607ed2fb7b7c22a6b268c8d9b7a0c776c871f897",
-  "05_bukti/pengujian_model/respons/15_respons_api.json": "b534eaca3b91da45140af9331a28112f0fa8dfc3287afecbbd08588521137d88",
-  "05_bukti/pengujian_model/respons/16_respons_api.json": "d00ee4e468a48d9fee45080a28a84f351cdefd9867f1040b242f6ffed05f260d",
-  "05_bukti/pengujian_model/respons/17_respons_api.json": "d6d79f4da61f732f04a9dee7b33eeeb72604755cab96fbe5271c21cb10bb44fb",
-  "05_bukti/pengujian_model/respons/18_respons_api.json": "6111a654ea3981475d9aee6b97cae14d45666b087a0de6121d0191985036a9ea",
-  "05_bukti/pengujian_model/respons/19_respons_api.json": "b534eaca3b91da45140af9331a28112f0fa8dfc3287afecbbd08588521137d88",
-  "05_bukti/pengujian_model/respons/20_respons_api.json": "75082aa5e7b1ab35214a59f5db578341c3595f70c1f34aa00bb1d9d92baa7078",
-  "05_bukti/pengujian_model/respons/21_respons_api.json": "04d1d39c712a17aed7a47d2dfce6a52634ac0e0bfff0cac44adb75c2106e0358",
-  "05_bukti/pengujian_model/respons/22_respons_api.json": "6e8b840a1011f4512de0b04a592832752e001f61adbf206bcfb79cd7e28bd3c2",
-  "05_bukti/pengujian_model/respons/23_respons_api.json": "c988af2ba136d0a18263ed055cde6859967c5ccfbe35e2d8390d9d1eedb98316",
-  "05_bukti/pengujian_model/respons/24_respons_api.json": "9cd248c33fb4b8b5cb04d119f9fe98c7fcdd9c5d37eec18c1c0cea103227fa78",
-  "05_bukti/pengujian_model/respons/25_respons_api.json": "7a53e8c69f1bdaca1f0e947423d037613e363840401f31262844d70f0bf7f172",
-  "05_bukti/pengujian_model/respons/26_respons_api.json": "39ea9240f1570d19f8ddd011b6066b863ffdc18df2e902b219278a807488e1ca",
-  "05_bukti/pengujian_model/respons/27_respons_api.json": "b534eaca3b91da45140af9331a28112f0fa8dfc3287afecbbd08588521137d88",
-  "05_bukti/pengujian_model/respons/28_respons_api.json": "8e8be96d57424461b0036d328fdc191193aa379157b7f27cebb8c301e739385c",
-  "05_bukti/pengujian_model/respons/29_respons_api.json": "04d1d39c712a17aed7a47d2dfce6a52634ac0e0bfff0cac44adb75c2106e0358",
-  "05_bukti/pengujian_model/respons/30_respons_api.json": "6e8b840a1011f4512de0b04a592832752e001f61adbf206bcfb79cd7e28bd3c2",
-  "05_bukti/pengujian_model/respons/31_respons_api.json": "0cb01fdcc65e300e15edc2a624865000f2b77845a3eab5b551fba5f31db58659",
-  "05_bukti/pengujian_model/respons/32_respons_api.json": "7240ad815e2a590f28cae7c7a77c2e2ec47af3225777ec855920da5472b9fe67",
-  "05_bukti/pengujian_model/respons/33_respons_api.json": "d00ee4e468a48d9fee45080a28a84f351cdefd9867f1040b242f6ffed05f260d",
-  "05_bukti/pengujian_model/respons/34_respons_api.json": "b534eaca3b91da45140af9331a28112f0fa8dfc3287afecbbd08588521137d88",
-  "05_bukti/pengujian_model/respons/35_respons_api.json": "b534eaca3b91da45140af9331a28112f0fa8dfc3287afecbbd08588521137d88",
-  "05_bukti/pengujian_model/respons/36_respons_api.json": "d00ee4e468a48d9fee45080a28a84f351cdefd9867f1040b242f6ffed05f260d",
-  "05_bukti/pengujian_model/respons/37_respons_api.json": "5a2a7d3044f962f370df5b3cc22c9c6efe55a526b881e0fcbeb5d4d47eda97af",
-  "05_bukti/pengujian_model/respons/38_respons_api.json": "c988af2ba136d0a18263ed055cde6859967c5ccfbe35e2d8390d9d1eedb98316",
-  "05_bukti/pengujian_model/respons/39_respons_api.json": "39ea9240f1570d19f8ddd011b6066b863ffdc18df2e902b219278a807488e1ca",
-  "05_bukti/pengujian_model/respons/40_respons_api.json": "7a53e8c69f1bdaca1f0e947423d037613e363840401f31262844d70f0bf7f172",
-  "05_bukti/pengujian_model/respons/41_respons_api.json": "ad4f5babdc22d051921baf0c97324f5f4d4bbcc87bb90cd50c94b238595d78f6",
-  "05_bukti/pengujian_model/respons/42_respons_api.json": "91a6415f12d5a172fbed499e596da6786281c51949bba1b1e2c4ab50b72e4b3b",
-  "05_bukti/pengujian_model/respons/43_respons_api.json": "b534eaca3b91da45140af9331a28112f0fa8dfc3287afecbbd08588521137d88",
-  "05_bukti/pengujian_model/respons/44_respons_api.json": "75082aa5e7b1ab35214a59f5db578341c3595f70c1f34aa00bb1d9d92baa7078",
-  "05_bukti/pengujian_model/respons/45_respons_api.json": "4ccfbc465587cb207eb1dac1e696515282e1d72043e1736e36ed470b75357f13",
-  "05_bukti/pengujian_model/respons/46_respons_api.json": "cb4588a37d4db0d01fcfd6e2607ed2fb7b7c22a6b268c8d9b7a0c776c871f897",
-  "05_bukti/pengujian_model/respons/47_respons_api.json": "6111a654ea3981475d9aee6b97cae14d45666b087a0de6121d0191985036a9ea",
-  "05_bukti/pengujian_model/respons/48_respons_api.json": "75082aa5e7b1ab35214a59f5db578341c3595f70c1f34aa00bb1d9d92baa7078",
-  "05_bukti/pengujian_model/respons/49_respons_api.json": "882692de1c9dba5e5f836b5be018a3d356223f4ab24ce7315b5214e213d9a703",
-  "05_bukti/pengujian_model/respons/50_respons_api.json": "0cb01fdcc65e300e15edc2a624865000f2b77845a3eab5b551fba5f31db58659",
-  "05_bukti/rujukan/fitur_30_kartu_anotasi.json": "038f50367670bfef13f49864238c87e7b15447e485982bf3507e22052c1264c8",
-  "05_bukti/rujukan/jumlah_suara_per_kartu.csv": "b447853b8f901031048e42df2f006e9c80356bb97df20751fd7a6fe251c4da13",
-  "05_bukti/rujukan/pedoman.txt": "5febcba24f9e4fd1322aaeb1c9f8f00f35d18e4f47951b370dde16e9d1f96e86",
-  "05_bukti/rujukan/sha256_keluaran.json": "27df9f834a45523808b547fd63cff9c2fe2e215737124ced9555a62c7024f384"
+  "bukti/pengujian_model/daftar_respons.csv": {
+    "sha256": "e34b12ee1182c92b8faf4e764f1519760ff8b55aa4313d556d4892fcdfc42a1d"
+  },
+  "bukti/pengujian_model/hasil_parser_ketat.json": {
+    "sha256": "46be6c7e9926120562828417aa2f00394bfc23101ed7753f32acc4f172ff3f48"
+  },
+  "bukti/pengujian_model/hasil_parser_normalisasi.json": {
+    "sha256": "f8478ecbe9c7c6b835c023fdbf6a1c0919852142f125895a75bbad218691c6b0"
+  },
+  "bukti/pengujian_model/permintaan_dan_label_rujukan.json": {
+    "sha256": "5ebc5ebf73d0ce46552d80dc5151b40bc0344b92a278cad7955f56149a401aaf"
+  },
+  "bukti/pengujian_model/respons/01_respons_api.json": {
+    "sha256": "fa912cf3db0459d712db20449aa700ce58132fb147021bf44a9b1cd3109fb1ec"
+  },
+  "bukti/pengujian_model/respons/02_respons_api.json": {
+    "sha256": "a4d21f58f137d7b8ef5e5d1ee3d5bcd5b6b8f2081758b27a91f12836c122dd5b"
+  },
+  "bukti/pengujian_model/respons/03_respons_api.json": {
+    "sha256": "ea127a3d9811a24ca60fcd504e15942f703e628518e399daeb8adfae0ab03b86"
+  },
+  "bukti/pengujian_model/respons/04_respons_api.json": {
+    "sha256": "21ddb6a15670deb244a6be27356fef22a2af4cd7e58a68dc39d05a41afcbd15d"
+  },
+  "bukti/pengujian_model/respons/05_respons_api.json": {
+    "sha256": "762d9aef9f7992da6847b34854c8d823ff5dd45498697e381e5a6ea5dfb68ebd"
+  },
+  "bukti/pengujian_model/respons/06_respons_api.json": {
+    "sha256": "448d16dd01df0e8c068b841298c72dba5a8218a4bcee40abf55ff84c8ba23f8d"
+  },
+  "bukti/pengujian_model/respons/07_respons_api.json": {
+    "sha256": "bd33f01763055fd943df668f9f8176b92eb09a9bbb6d2075df926dc88b59bb03"
+  },
+  "bukti/pengujian_model/respons/08_respons_api.json": {
+    "sha256": "5aa54b7c669d1da750f550fb68402c59a24c5b0b42f5d6b214f53b291e6b13ec"
+  },
+  "bukti/pengujian_model/respons/09_respons_api.json": {
+    "sha256": "171c1ea59b3e32fabac047dd2720022344c695b254411bb7de31550b2d68c592"
+  },
+  "bukti/pengujian_model/respons/10_respons_api.json": {
+    "sha256": "c7a64f416a5fe7808d21bbf8d28989261600a566d44e08aed1248e9539438d7a"
+  },
+  "bukti/pengujian_model/respons/11_respons_api.json": {
+    "sha256": "88a479228502c57ce42452963958bd34e6cbc2d0093c0e9fcdea448010073518"
+  },
+  "bukti/pengujian_model/respons/12_respons_api.json": {
+    "sha256": "7fa26b5c6e3e137880c6f3d51d0aac05e2c334798bc5e62ba196ec6b50ba40da"
+  },
+  "bukti/pengujian_model/respons/13_respons_api.json": {
+    "sha256": "a75e6eab5e35031fbfce99c0f2fb1d614adb4c3e843da9cc644688bcfc96c9bd"
+  },
+  "bukti/pengujian_model/respons/14_respons_api.json": {
+    "sha256": "425e64ebd2c5909210ab1a7e76675915cba662539f9fcd1faed7ed3f33fccf9b"
+  },
+  "bukti/pengujian_model/respons/15_respons_api.json": {
+    "sha256": "07090371a16ea682963e73228bbe7a55983ea4cf5d90865ed7b89e2764ff2601"
+  },
+  "bukti/pengujian_model/respons/16_respons_api.json": {
+    "sha256": "65954e77e6fb58292425b4810209c0e2ba2baf1322d76754b0f27e769708533c"
+  },
+  "bukti/pengujian_model/respons/17_respons_api.json": {
+    "sha256": "69dfc24f20fb5f2b5c51f85baf36b304dd486e86743171d9ec1e61742508d0e6"
+  },
+  "bukti/pengujian_model/respons/18_respons_api.json": {
+    "sha256": "442a8f5babf0f13bc52106f7b30a6a28b6051cc695994b71eab0d332bb6e5c4a"
+  },
+  "bukti/pengujian_model/respons/19_respons_api.json": {
+    "sha256": "de057f6fd39d6b30a8878e43f722fecd8a1644bca0672a404d85eff60dcf199b"
+  },
+  "bukti/pengujian_model/respons/20_respons_api.json": {
+    "sha256": "70b816121c8672d120e94c2776e0e7a2490ecd3e131f7f71c0c4e2df46b5298d"
+  },
+  "bukti/pengujian_model/respons/21_respons_api.json": {
+    "sha256": "0084e4060c0bf9d359b54aaad81a8f885eafece0d5b76fdf44dd0a6ff8e8f701"
+  },
+  "bukti/pengujian_model/respons/22_respons_api.json": {
+    "sha256": "7168f22f03dc8afcaa31fd34e34f0a1e48925437e3d9a0443731849c73ee30c8"
+  },
+  "bukti/pengujian_model/respons/23_respons_api.json": {
+    "sha256": "895377da9b7282045237f3bdd2b922a4284faf9935e204af14dc356d73b55b6c"
+  },
+  "bukti/pengujian_model/respons/24_respons_api.json": {
+    "sha256": "e6fac7feda6c872df08946ca720447d0956edb082708049cf7c568ad1ae6585d"
+  },
+  "bukti/pengujian_model/respons/25_respons_api.json": {
+    "sha256": "e91eb3f5722db1c120e0b8aa1bef02a0219658b056da47959cf496c60d2e4283"
+  },
+  "bukti/pengujian_model/respons/26_respons_api.json": {
+    "sha256": "fef3309e3d9a287ddb9e7bdf0f128daca0ad6fb44da7af0a71f39a1a4d27bd29"
+  },
+  "bukti/pengujian_model/respons/27_respons_api.json": {
+    "sha256": "bdbf20e6295135813924d100e1e9f0fad5faf85de13c350f34c89a5d9a48485a"
+  },
+  "bukti/pengujian_model/respons/28_respons_api.json": {
+    "sha256": "9d1549d83888797f7d4f7f211cc8545dca3023fdc96a4aaf3c88a0cb0b1dee84"
+  },
+  "bukti/pengujian_model/respons/29_respons_api.json": {
+    "sha256": "c2fe9ba5b73c79d9adcc38ba61ecdbe64b34d72b05eb8751bb86038202f6eea2"
+  },
+  "bukti/pengujian_model/respons/30_respons_api.json": {
+    "sha256": "978cd588449966379fc921006334e410c56567c7550369b816fb8ed990ea1f2c"
+  },
+  "bukti/pengujian_model/respons/31_respons_api.json": {
+    "sha256": "7532bee7485742d370daf195902b552d7f334bf0617d36c0f56f1032ebca3e44"
+  },
+  "bukti/pengujian_model/respons/32_respons_api.json": {
+    "sha256": "20b0237d56cfbba304767b208bead615ad63405226affa5dab7c7ff833ffd4c0"
+  },
+  "bukti/pengujian_model/respons/33_respons_api.json": {
+    "sha256": "7a521a5b58d6613ecc4dc57c5bdfa49e25bf980b4d9106a81ced468f6fbe7223"
+  },
+  "bukti/pengujian_model/respons/34_respons_api.json": {
+    "sha256": "2214dfd4b77b3b49d55e57b84670ee5e707623c9aa82d16bb10473c7e82dafb4"
+  },
+  "bukti/pengujian_model/respons/35_respons_api.json": {
+    "sha256": "b1cc8710046eea68c846951a8812abdce2d7b9ee63498057a0cc770acb5fdef0"
+  },
+  "bukti/pengujian_model/respons/36_respons_api.json": {
+    "sha256": "44a4e98f8ed377721462fd2337b7531d534b96f407f4b8a6adc29fcff5626c51"
+  },
+  "bukti/pengujian_model/respons/37_respons_api.json": {
+    "sha256": "c68091f5a9d7bcdab68415b1b3981da43e0257efe03472250fa159c906e4768a"
+  },
+  "bukti/pengujian_model/respons/38_respons_api.json": {
+    "sha256": "6790ba8d3759aa63a29683c7dca76e8adf54c75a90e016f236f1a5bafa06c347"
+  },
+  "bukti/pengujian_model/respons/39_respons_api.json": {
+    "sha256": "153ff94b80d5de45d95ff564c3754a0df29dc83e076aa1b7bf0be3a6b7d9cc01"
+  },
+  "bukti/pengujian_model/respons/40_respons_api.json": {
+    "sha256": "80c88c5efdb6338315d2844723092ddc5408c433d87fd70612977f6f857ba3bf"
+  },
+  "bukti/pengujian_model/respons/41_respons_api.json": {
+    "sha256": "004f55f864ce87558716f85f86e51f63a6509a6abd9bc0672167df7a19b4f837"
+  },
+  "bukti/pengujian_model/respons/42_respons_api.json": {
+    "sha256": "217231d57115188a8521f591267a05931cbfd026945602aa9d4c4413d3271104"
+  },
+  "bukti/pengujian_model/respons/43_respons_api.json": {
+    "sha256": "82282e97c9ef27d21e9cb2bd3b07097f26404920175513326419358a753d4c91"
+  },
+  "bukti/pengujian_model/respons/44_respons_api.json": {
+    "sha256": "4086a5748940d95f106f1edb56865e8c17a24310b7822997eb8c0b021d085120"
+  },
+  "bukti/pengujian_model/respons/45_respons_api.json": {
+    "sha256": "5ba3933af138ca00ceffdb6d5d76e408b341da94fdd765cf290be014d533e955"
+  },
+  "bukti/pengujian_model/respons/46_respons_api.json": {
+    "sha256": "06c084b330d22df71c70945385664769b8006f83c26ea4e5e83be8f74edb9ad1"
+  },
+  "bukti/pengujian_model/respons/47_respons_api.json": {
+    "sha256": "2f2177a1699eabcb297827ea79cafa4771704dd6ba2a6a319224ebc98557785d"
+  },
+  "bukti/pengujian_model/respons/48_respons_api.json": {
+    "sha256": "e60f9786d3b13b9106fb7267f488394cc912c2826564332506f4b2157958433b"
+  },
+  "bukti/pengujian_model/respons/49_respons_api.json": {
+    "sha256": "00c1ded798b131a3d6664a18d81a28162b59c734fe063daff65097866153c42c"
+  },
+  "bukti/pengujian_model/respons/50_respons_api.json": {
+    "sha256": "72fc9dd5afa25cbd62b06cb9a2f46d762f45064630e161a82553eb66a003cce2"
+  },
+  "bukti/rujukan/fitur_30_kartu_anotasi.json": {
+    "sha256": "038f50367670bfef13f49864238c87e7b15447e485982bf3507e22052c1264c8"
+  },
+  "bukti/rujukan/jumlah_suara_per_kartu.csv": {
+    "sha256": "b447853b8f901031048e42df2f006e9c80356bb97df20751fd7a6fe251c4da13"
+  },
+  "bukti/rujukan/manifest_30_kartu.json": {
+    "sha256": "3f2daa803f0633f86a62304550d53d8b0ca56a0444243138c2f50bbf7e1c42f7"
+  },
+  "bukti/rujukan/pedoman.txt": {
+    "sha256": "5febcba24f9e4fd1322aaeb1c9f8f00f35d18e4f47951b370dde16e9d1f96e86"
+  },
+  "bukti/rujukan/sha256_keluaran.json": {
+    "sha256": "27df9f834a45523808b547fd63cff9c2fe2e215737124ced9555a62c7024f384"
+  },
+  "data_binance/arsip_harian/BTCUSDT-aggTrades-2026-10-15.zip": {
+    "sha256": "623df722aa8742fa6bf460c3319abc3b8e7ed4761c88002d2ca354db307db748",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-15.zip"
+  },
+  "data_binance/arsip_harian/BTCUSDT-aggTrades-2026-10-15.zip.CHECKSUM": {
+    "sha256": "f562e88f2d9fc18acf32242e84e96aa2ee5988f20b9d08fcf7a4042c4b904e06"
+  },
+  "data_binance/arsip_harian/BTCUSDT-aggTrades-2026-10-16.zip": {
+    "sha256": "169d30252f40248464deeab4a7bbe0d1420190b25d38082744c05c5c6000b0b0",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-16.zip"
+  },
+  "data_binance/arsip_harian/BTCUSDT-aggTrades-2026-10-16.zip.CHECKSUM": {
+    "sha256": "0493a3d8a747e989a513902807f1e543bce26045e8b067795bf8a7c1c5c8b67c"
+  },
+  "data_binance/arsip_harian/BTCUSDT-aggTrades-2026-10-20.zip": {
+    "sha256": "8bf47107d00b6a62148a99f5a62953d4b70f0ecd616b3b93ad957015cd8103bf",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-20.zip"
+  },
+  "data_binance/arsip_harian/BTCUSDT-aggTrades-2026-10-20.zip.CHECKSUM": {
+    "sha256": "bf0071f334c03e003a2da6e5bcb8e39deace73fb043638bdeed35cd8fda206e8"
+  },
+  "data_binance/arsip_harian/BTCUSDT-aggTrades-2026-10-21.zip": {
+    "sha256": "3adefe0c3bf271513271bae56b68cfc02121503ef3c363285881552c9d911cfc",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-21.zip"
+  },
+  "data_binance/arsip_harian/BTCUSDT-aggTrades-2026-10-21.zip.CHECKSUM": {
+    "sha256": "4ac3473c48c78a9f83b9b18a67bf82bbcfee20df68e01b9339868bc0c2d9d144"
+  },
+  "data_binance/arsip_harian/BTCUSDT-aggTrades-2026-10-22.zip": {
+    "sha256": "9cac084b5e1456356429b2b318e60039a1082153e87f1b23150e1d6761a11e82",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-22.zip"
+  },
+  "data_binance/arsip_harian/BTCUSDT-aggTrades-2026-10-22.zip.CHECKSUM": {
+    "sha256": "af9353a401cda4f5a5acfd0f73ccb35ae9142db18b486feb41b23e427723feb6"
+  },
+  "data_binance/arsip_harian/BTCUSDT-aggTrades-2026-10-23.zip": {
+    "sha256": "6cc56ad96e162ce75239efe8ee2a7bdd8fa8dd4eaf2dbeaa396c6e745c6b3a29",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-23.zip"
+  },
+  "data_binance/arsip_harian/BTCUSDT-aggTrades-2026-10-23.zip.CHECKSUM": {
+    "sha256": "fd836cee95032c4e5fdb16bab0d65221a1ee1e48279c5760e859ec60e14d3903"
+  },
+  "data_binance/arsip_harian/BTCUSDT-aggTrades-2026-10-24.zip": {
+    "sha256": "ef6728f99972572d10982d711889ae84a38ab952920c6dd88e3a358da7ab8997",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-24.zip"
+  },
+  "data_binance/arsip_harian/BTCUSDT-aggTrades-2026-10-24.zip.CHECKSUM": {
+    "sha256": "241b420485c1fbe44ea76fa925a1e6b969cad3d60b80db53a5abf7f8e880482a"
+  },
+  "data_binance/arsip_harian/BTCUSDT-aggTrades-2026-10-25.zip": {
+    "sha256": "119454dc20f8df2e366ac515aff9f9ab99cf896a9312158ab1f9aaefe9b3aa35",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-25.zip"
+  },
+  "data_binance/arsip_harian/BTCUSDT-aggTrades-2026-10-25.zip.CHECKSUM": {
+    "sha256": "4fbda3b7aa6f31e0b0a5cc4a5cbfd49e7ae67e9ca3ca48edbea17ff162235f54"
+  },
+  "data_binance/arsip_harian/BTCUSDT-aggTrades-2026-10-26.zip": {
+    "sha256": "ccba13649b4e8fb1569cfe52401a9ef920f1eccfd7f2c85550bee582288746df",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-26.zip"
+  },
+  "data_binance/arsip_harian/BTCUSDT-aggTrades-2026-10-26.zip.CHECKSUM": {
+    "sha256": "fe127ac4ae9fd0ec533294dcc5a55b223c12078663a6bc4f5f2a6e9446b78116"
+  },
+  "data_binance/arsip_harian/BTCUSDT-aggTrades-2026-10-27.zip": {
+    "sha256": "1989595d47684dc145664e94885c29f1790906ed7a64d9e30a0f8e3b091160f9",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-27.zip"
+  },
+  "data_binance/arsip_harian/BTCUSDT-aggTrades-2026-10-27.zip.CHECKSUM": {
+    "sha256": "6139aae61355f2e18d1271ccb3576fd7a3ba0a2f3ade4bce40f6d615e72634ba"
+  },
+  "data_binance/arsip_harian/BTCUSDT-aggTrades-2026-10-28.zip": {
+    "sha256": "542292cffa36b2038807bb88bcc247daca5dda37256028cc8e64dd09419ed53a",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-28.zip"
+  },
+  "data_binance/arsip_harian/BTCUSDT-aggTrades-2026-10-28.zip.CHECKSUM": {
+    "sha256": "b40581dfabfac19851de38f043848951f44996c6b0374fa85775fbc108fb529b"
+  },
+  "data_binance/arsip_harian/BTCUSDT-aggTrades-2026-10-29.zip": {
+    "sha256": "b52807d4a375e2cc8b84d902e725f4dbb9c0a008ee5602d831f061f5ce228b97",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-29.zip"
+  },
+  "data_binance/arsip_harian/BTCUSDT-aggTrades-2026-10-29.zip.CHECKSUM": {
+    "sha256": "c88e7f36d34d1df31bf42fb663c8e055cc990adf097f43b1832c049a0613bd9a"
+  },
+  "data_binance/arsip_latihan/BTCUSDT-15m-2026-10-12.zip": {
+    "sha256": "dad300d2a682c2889d6d478eb6ce8afffde6d817c949398d10d81b467127aef5",
+    "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/15m/BTCUSDT-15m-2026-10-12.zip"
+  },
+  "data_binance/arsip_latihan/BTCUSDT-15m-2026-10-12.zip.CHECKSUM": {
+    "sha256": "f990daf25fbe8e6277199dafdaadf6b7b1c582a952b1418e59aec553fcd51e2b"
+  },
+  "data_binance/arsip_latihan/BTCUSDT-aggTrades-2026-10-12.zip": {
+    "sha256": "c46e1c102b05f3a33ca6fb6b449f7213c07bc7e0ec5c8cf1d213f78c29eff579",
+    "url": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-10-12.zip"
+  },
+  "data_binance/arsip_latihan/BTCUSDT-aggTrades-2026-10-12.zip.CHECKSUM": {
+    "sha256": "2a99f2cb8df0f3550aa54b50ca98ec0a5aed66e612965e92ae2d4ce72deb4de6"
+  }
 }

@@ -1,0 +1,35 @@
+{
+  "body": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```json\n{\"label\":\"akumulasi\"}\n```",
+          "name": null,
+          "reasoning_content": null,
+          "role": "assistant",
+          "tool_calls": []
+        }
+      }
+    ],
+    "created": 1795496128,
+    "id": "chatcmpl-RbsDjt2p2KWZj3aCJePPiwee",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "object": "chat.completion",
+    "service_tier": "default",
+    "usage": {
+      "completion_tokens": 13,
+      "estimated_cost": 0.00017484000000000003,
+      "prompt_tokens": 3259,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3272
+    }
+  },
+  "elapsed_seconds": 1.2285845000005793,
+  "status": 200
+}

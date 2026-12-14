@@ -1,0 +1,35 @@
+{
+  "body": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "```json\n{\n  \"label\": \"distribusi\"\n}\n```",
+          "name": null,
+          "reasoning_content": null,
+          "role": "assistant",
+          "tool_calls": []
+        }
+      }
+    ],
+    "created": 1795496171,
+    "id": "chatcmpl-RZOri3YDezmRJvSOLNrJUF81",
+    "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "object": "chat.completion",
+    "service_tier": "default",
+    "usage": {
+      "completion_tokens": 16,
+      "estimated_cost": 0.00017532000000000002,
+      "prompt_tokens": 3258,
+      "prompt_tokens_details": {
+        "cache_write_tokens": null,
+        "cached_tokens": 512
+      },
+      "total_tokens": 3274
+    }
+  },
+  "elapsed_seconds": 1.252381599999353,
+  "status": 200
+}

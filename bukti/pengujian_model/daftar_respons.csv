@@ -1,0 +1,93 @@
+nomor,berkas_respons,ID,strategi,label_rujukan,isi_jawaban,finish_reason,label_dibaca_apa_adanya,label_setelah_normalisasi,benar
+1,01_respons_api.json,U02,zero,distribusi,"{""label"":""tidak dapat dinilai""}",stop,tidak dapat dinilai,tidak dapat dinilai,0
+2,02_respons_api.json,U02,five,distribusi,"{""label"": ""netral""}",stop,netral,netral,0
+3,03_respons_api.json,U03,five,netral,"{""label"": ""netral""}",stop,netral,netral,1
+4,04_respons_api.json,U03,zero,netral,"{""label"":""netral""}",stop,netral,netral,1
+5,05_respons_api.json,U04,zero,netral,"{""label"":""netral""}",stop,netral,netral,1
+6,06_respons_api.json,U04,five,netral,"{""label"": ""akumulasi""}",stop,akumulasi,akumulasi,0
+7,07_respons_api.json,U08,five,distribusi,"{""label"": ""netral""}",stop,netral,netral,0
+8,08_respons_api.json,U08,zero,distribusi,"```json
+{""label"":""netral""}
+```",stop,tidak valid,netral,0
+9,09_respons_api.json,U10,zero,akumulasi,"{""label"":""akumulasi""}",stop,akumulasi,akumulasi,1
+10,10_respons_api.json,U10,five,akumulasi,"{""label"": ""akumulasi""}",stop,akumulasi,akumulasi,1
+11,11_respons_api.json,U11,five,netral,"{""label"": ""netral""}",stop,netral,netral,1
+12,12_respons_api.json,U11,zero,netral,"```json
+{""label"":""netral""}
+```",stop,tidak valid,netral,1
+13,13_respons_api.json,U12,zero,akumulasi,"```json
+{""label"": ""akumulasi""}
+```",stop,tidak valid,akumulasi,1
+14,14_respons_api.json,U12,five,akumulasi,"{""label"": ""akumulasi""}",stop,akumulasi,akumulasi,1
+15,15_respons_api.json,U13,five,akumulasi,"{""label"": ""akumulasi""}",stop,akumulasi,akumulasi,1
+16,16_respons_api.json,U13,zero,akumulasi,"```json
+{""label"": ""akumulasi""}
+```",stop,tidak valid,akumulasi,1
+17,17_respons_api.json,U14,zero,distribusi,"```json
+{""label"": ""netral""}
+```",stop,tidak valid,netral,0
+18,18_respons_api.json,U14,five,distribusi,"{""label"": ""distribusi""}",stop,distribusi,distribusi,1
+19,19_respons_api.json,U15,five,akumulasi,"{""label"": ""akumulasi""}",stop,akumulasi,akumulasi,1
+20,20_respons_api.json,U15,zero,akumulasi,"```json
+{""label"":""netral""}
+```",stop,tidak valid,netral,0
+21,21_respons_api.json,U16,zero,netral,"```json
+{""label"":""netral""}
+```",stop,tidak valid,netral,1
+22,22_respons_api.json,U16,five,netral,"{""label"": ""distribusi""}",stop,distribusi,distribusi,0
+23,23_respons_api.json,U17,five,akumulasi,"{""label"": ""akumulasi""}",stop,akumulasi,akumulasi,1
+24,24_respons_api.json,U17,zero,akumulasi,"```json
+{""label"":""akumulasi""}
+```",stop,tidak valid,akumulasi,1
+25,25_respons_api.json,U18,zero,netral,"```json
+{""label"": ""netral""}
+```",stop,tidak valid,netral,1
+26,26_respons_api.json,U18,five,netral,"{""label"": ""netral""}",stop,netral,netral,1
+27,27_respons_api.json,U19,five,akumulasi,"{""label"": ""akumulasi""}",stop,akumulasi,akumulasi,1
+28,28_respons_api.json,U19,zero,akumulasi,"```json
+{""label"":""akumulasi""}
+```",stop,tidak valid,akumulasi,1
+29,29_respons_api.json,U20,zero,distribusi,"```json
+{""label"":""netral""}
+```",stop,tidak valid,netral,0
+30,30_respons_api.json,U20,five,distribusi,"{""label"": ""distribusi""}",stop,distribusi,distribusi,1
+31,31_respons_api.json,U21,five,distribusi,"{""label"": ""distribusi""}",stop,distribusi,distribusi,1
+32,32_respons_api.json,U21,zero,distribusi,"```json
+{""label"":""netral""}
+```",stop,tidak valid,netral,0
+33,33_respons_api.json,U22,zero,akumulasi,"```json
+{""label"": ""akumulasi""}
+```",stop,tidak valid,akumulasi,1
+34,34_respons_api.json,U22,five,akumulasi,"{""label"": ""akumulasi""}",stop,akumulasi,akumulasi,1
+35,35_respons_api.json,U23,five,akumulasi,"{""label"": ""akumulasi""}",stop,akumulasi,akumulasi,1
+36,36_respons_api.json,U23,zero,akumulasi,"```json
+{""label"": ""akumulasi""}
+```",stop,tidak valid,akumulasi,1
+37,37_respons_api.json,U24,zero,netral,"```json
+{""label"":""netral""}
+```",stop,tidak valid,netral,1
+38,38_respons_api.json,U24,five,netral,"{""label"": ""akumulasi""}",stop,akumulasi,akumulasi,0
+39,39_respons_api.json,U25,five,distribusi,"{""label"": ""netral""}",stop,netral,netral,0
+40,40_respons_api.json,U25,zero,distribusi,"```json
+{""label"": ""netral""}
+```",stop,tidak valid,netral,0
+41,41_respons_api.json,U26,zero,akumulasi,"```json
+{""label"": ""akumulasi""}
+```",stop,tidak valid,akumulasi,1
+42,42_respons_api.json,U26,five,akumulasi,"{""label"": ""akumulasi""}",stop,akumulasi,akumulasi,1
+43,43_respons_api.json,U27,five,akumulasi,"{""label"": ""akumulasi""}",stop,akumulasi,akumulasi,1
+44,44_respons_api.json,U27,zero,akumulasi,"```json
+{""label"":""netral""}
+```",stop,tidak valid,netral,0
+45,45_respons_api.json,U28,zero,netral,"{""label"":""akumulasi""}",stop,akumulasi,akumulasi,0
+46,46_respons_api.json,U28,five,netral,"{""label"": ""akumulasi""}",stop,akumulasi,akumulasi,0
+47,47_respons_api.json,U29,five,distribusi,"{""label"": ""distribusi""}",stop,distribusi,distribusi,1
+48,48_respons_api.json,U29,zero,distribusi,"```json
+{""label"":""netral""}
+```",stop,tidak valid,netral,0
+49,49_respons_api.json,U30,zero,distribusi,"```json
+{
+  ""label"": ""distribusi""
+}
+```",stop,tidak valid,distribusi,1
+50,50_respons_api.json,U30,five,distribusi,"{""label"": ""distribusi""}",stop,distribusi,distribusi,1

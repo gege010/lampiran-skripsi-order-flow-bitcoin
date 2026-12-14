@@ -1,6 +1,7 @@
 /hasil_pengujian/
-/02_data/**/*.zip
-/02_data/**/*.unduhan
+/data_binance/**/*.zip
+/data_binance/**/*.unduhan
+/lembar_kerja/
 __pycache__/
 *.py[cod]
 .venv/
