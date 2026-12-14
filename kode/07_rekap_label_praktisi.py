@@ -13,20 +13,23 @@ from fractions import Fraction
 from bantu_umum import HASIL, LABELS, RUJUKAN, baca, cocok_json, simpan
 
 
-def fleiss_kappa(daftar_suara, penilai=3):
-    """Fleiss' Kappa sebagai pecahan eksak. daftar_suara: satu Counter {kelas: jumlah} per kartu.
+def fleiss_kappa(per_kartu):
+    """Fleiss' Kappa tiga penilai sebagai pecahan eksak; per_kartu berisi satu Counter {kelas: suara} per kartu.
 
-    Mengembalikan (kappa, kesepakatan teramati P̄, kesepakatan harapan P̄e).
+    Baris perhitungan sama dengan Algoritme 4.1 skripsi. Mengembalikan (kappa, kesepakatan teramati P̄,
+    kesepakatan harapan P̄e).
     """
-    pasangan = penilai * (penilai - 1)
-    teramati = sum(Fraction(sum(n * (n - 1) for n in s.values()), pasangan) for s in daftar_suara)
-    teramati /= len(daftar_suara)
-    marginal = Counter()
-    for s in daftar_suara:
-        marginal.update(s)
-    total = sum(marginal.values())
-    harapan = sum(Fraction(n, total) ** 2 for n in marginal.values())
-    return (teramati - harapan) / (1 - harapan), teramati, harapan
+    counts = sum(per_kartu, Counter())
+    total = sum(counts.values())
+    observed = sum(
+        Fraction(sum(n * (n - 1) for n in c.values()), 6)
+        for c in per_kartu
+    ) / len(per_kartu)
+    expected_agreement = sum(
+        Fraction(n, total)**2 for n in counts.values()
+    )
+    kappa = (observed - expected_agreement) / (1 - expected_agreement)
+    return kappa, observed, expected_agreement
 
 
 def main():

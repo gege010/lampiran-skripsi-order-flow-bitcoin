@@ -14,7 +14,10 @@ Keluaran : <folder hasil>/kirim_ulang/<tanggal_jam>/
              respons/NN_respons_api.json         status, isi jawaban, token, dan estimasi biaya
 Lanjutan : python kode/10_evaluasi_respons_tersimpan.py --run-baru <folder run>
            (otomatis bila memakai: python jalankan_alur_penelitian.py --kirim-ulang-ke-model).
-Skripsi  : Subbab 4.5.5 dan 4.6.1; Algoritme 4.2.
+Skripsi  : Subbab 4.5.5 dan 4.6.1. Baris 9–23 Algoritme 4.2 dikutip dari skrip pengiriman 24 November
+           2026 (bukti/kode_asli/runner_snapshot.py, tidak ikut repositori publik karena memuat nama
+           panggilan praktisi). Tahap ini mengulang langkah yang sama: kirim, simpan respons, lalu
+           berhenti bila status bukan 200 atau ID model berbeda.
 """
 import argparse
 from datetime import datetime, timezone

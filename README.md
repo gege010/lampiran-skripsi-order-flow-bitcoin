@@ -5,7 +5,7 @@ Repositori ini berisi data, kode, dan jawaban model yang dipakai dalam skripsi b
 > **Perbandingan *Zero-Shot* dan *Five-Shot Prompting* pada Model DeepSeek-V4-Flash untuk Klasifikasi Pola *Order Flow* Bitcoin**
 > Anugerah Gabriel Hutajulu — Sistem Informasi, Fakultas Ilmu Komputer, Universitas Brawijaya
 
-Dengan repositori ini, siapa pun dapat menghitung ulang semua angka hasil skripsi di komputernya sendiri. Nomor bab, tabel, dan gambar di bawah mengikuti naskah Revisi 60.
+Dengan repositori ini, siapa pun dapat menghitung ulang semua angka hasil skripsi di komputernya sendiri. Nomor bab, tabel, dan gambar di bawah mengikuti naskah skripsi.
 
 ## Gambaran singkat penelitian
 
@@ -96,6 +96,15 @@ manifest_sumber.json           SHA-256 setiap berkas masukan (dan tautan arsip B
 | 12 | `12_analisis_tambahan.py` | Interval Wilson, Tabel 5.8, dan pembagian strata Gambar 4.4 |
 
 Bagian atas setiap berkas kode menjelaskan masukan, keluaran, dan bagian skripsi yang terkait. Tahap 06a, yang membangun lembar kerja, hanya ada di paket penelitian lengkap karena memuat nama samaran praktisi.
+
+Algoritme di Bab 4 dapat dicocokkan dengan kode berikut:
+- Algoritme 4.1 sama dengan `kode/07_rekap_label_praktisi.py` baris 22–31.
+- Algoritme 4.2 baris 1–8 sama dengan `kode/08_susun_prompt_berpasangan.py` baris 52–59. Baris 9–23 dikutip dari skrip pengiriman 24 November 2026, yang hanya ada di paket penelitian lengkap karena memuat nama samaran praktisi. Tahap 09 menjalankan langkah yang sama.
+- Algoritme 4.3 sama dengan `kode/10_evaluasi_respons_tersimpan.py` baris 220–237.
+
+Asal kode:
+- Tahap 03–05 sama dengan kode yang dijalankan saat penelitian. Perbedaannya hanya lokasi berkas dan pencocokan keluaran dengan arsip.
+- Tahap 07, 08, 10, dan 12 disusun setelah pengujian 24 November 2026 untuk menghitung ulang hasil dari arsip. Keluarannya dicocokkan dengan SHA-256 hasil penelitian.
 
 ## Pilihan lain
 

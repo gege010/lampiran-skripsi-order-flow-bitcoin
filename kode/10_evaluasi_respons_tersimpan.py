@@ -216,12 +216,27 @@ def main():
         if baca_csv(delivery / "daftar_respons.csv") != baca_csv(RUN_ASLI / "daftar_respons.csv"):
             raise ValueError("daftar_respons.csv berbeda dari bukti/pengujian_model/daftar_respons.csv.")
 
-    votes = {(row["id"], row["strategy"]): row["reference"] == row["label_normalized"] for row in clean}
-    pair_count = Counter((votes[i, "zero"], votes[i, "five"]) for i in protocol["targets"])
+    # Baris berikut sama dengan Algoritme 4.3 skripsi (baris 1-18).
+    votes = {
+        (row["id"], row["strategy"]):
+            row["reference"] == row["label_normalized"]
+        for row in clean
+    }
+    pair_count = Counter(
+        (votes[i, "zero"], votes[i, "five"])
+        for i in protocol["targets"]
+    )
     if len(votes) != 50 or len(protocol["targets"]) != 25:
         raise ValueError("Jumlah pasangan pengujian tidak sesuai.")
     b, c = pair_count[True, False], pair_count[False, True]
-    p_value = mcnemar_eksak(b, c)
+    n = b + c
+    p_value = min(
+        Fraction(1),
+        2 * sum(Fraction(comb(n, j), 2**n)
+                for j in range(min(b, c) + 1)),
+    )
+    if p_value != mcnemar_eksak(b, c):
+        raise ValueError("Perhitungan McNemar tidak konsisten.")
 
     ringkas, detail, matrices = {}, [], []
     columns = (*LABELS, ABSTENSI, "tidak valid")

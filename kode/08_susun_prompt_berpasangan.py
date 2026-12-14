@@ -39,7 +39,8 @@ def bangun():
         return json.dumps({"columns": columns, "target_starts_at_index": 60,
                            "candles": [[c[k] for k in columns] for c in minute]}, separators=(",", ":"))
 
-    targets = {i: labels[i] for i in sorted(set(rows) - set(DEMONSTRASI))}
+    example_ids = list(DEMONSTRASI)
+    targets = {i: labels[i] for i in sorted(set(rows) - set(example_ids))}
     requests = []
     for index, i in enumerate(targets):
         # Urutan strategi berselang-seling agar zero-shot tidak selalu dikirim lebih dulu.
@@ -47,11 +48,15 @@ def bangun():
             messages = [{"role": "system", "content": "Klasifikasikan order flow BTCUSDT. " + rules +
                          "\nKeluarkan hanya JSON dengan kunci label dan salah satu nilai akumulasi, distribusi, "
                          "netral, atau tidak dapat dinilai sesuai pedoman."}]
-            if strategy == "five":
-                for j in DEMONSTRASI:
-                    messages.extend([{"role": "user", "content": sample(j)},
-                                     {"role": "assistant", "content": json.dumps({"label": demos[j]})}])
-            messages.append({"role": "user", "content": sample(i)})
+            # Baris berikut sama dengan Algoritme 4.2 skripsi (baris 1-8).
+            if strategy == 'five':
+                for j in example_ids:
+                    messages += [
+                        {'role': 'user', 'content': sample(j)},
+                        {'role': 'assistant',
+                         'content': json.dumps({'label': labels[j]})},
+                    ]
+            messages.append({'role': 'user', 'content': sample(i)})
             requests.append({"id": i, "strategy": strategy, "payload": {
                 "model": MODEL, "temperature": 0, "reasoning_effort": "none", "max_tokens": 64,
                 "messages": messages}})
