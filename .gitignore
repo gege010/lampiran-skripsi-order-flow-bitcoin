@@ -1,10 +1,10 @@
 /hasil_pengujian/
 /data_binance/**/*.zip
 /data_binance/**/*.unduhan
-/lembar_kerja/
+/bukti/endpoint_lengkap/
+/bukti/endpoint_tidak_lengkap/
 __pycache__/
 *.py[cod]
 .venv/
 .env
 .env.*
-*.xlsx

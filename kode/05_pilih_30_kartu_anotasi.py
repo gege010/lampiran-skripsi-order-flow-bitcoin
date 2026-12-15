@@ -1,5 +1,7 @@
 """Tahap 05 — pilih 10 kartu per strata, urutkan menurut waktu, dan beri ID U01–U30.
 
+Asal    : skrip yang dijalankan saat penelitian (bukti/kode_asli/compact.py); hanya lokasi berkas dan
+          pencocokan keluaran dengan arsip yang disesuaikan.
 Masukan : fitur_217_jendela.json dan manifest_217_jendela.json dari tahap 04.
 Keluaran: manifest_30_kartu.json dan fitur_30_kartu_anotasi.json (30 kartu U01–U30), serta
           fitur_60_jendela_antara.json (30 jendela pilot P ditambah 30 kartu U; dipakai tahap 06a

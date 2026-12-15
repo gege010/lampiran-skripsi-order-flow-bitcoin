@@ -1,4 +1,46 @@
 {
+  "bukti/fitur_uji_teknis/bars.json": {
+    "sha256": "48a6e18548343032ef58e4704d3152c0d3a9ad719a323c0025bfc164ec9868a5"
+  },
+  "bukti/fitur_uji_teknis/manifest.json": {
+    "sha256": "711ec40d587bb40df0be5a8ce1ac25f60ea7c677739e47792f02dfb9e4780950"
+  },
+  "bukti/fitur_uji_teknis/samples.json": {
+    "sha256": "e6fbd276416e76ce699044b17a431a6023fa951e1f2242c9ef918f26c89a8b49"
+  },
+  "bukti/kode_asli/buat_grafik_k3.py": {
+    "sha256": "d5bd21d6e4015c86ae01b6bb61bae0161ed50351788c85e7f9893608958aed58"
+  },
+  "bukti/kode_asli/build.py": {
+    "sha256": "94db583634d87f8c1eeef9e0b8749558a2415d9d057b31eb2e5394184102f23a"
+  },
+  "bukti/kode_asli/build_compact.mjs": {
+    "sha256": "e9192dd4e36f81998c430d78e9dc420244610cc44749a6a29c576850d2a1716d"
+  },
+  "bukti/kode_asli/compact.py": {
+    "sha256": "05389ead24e2faa8a3ba37f8d8ddcb5f41e1d97ee2c96c40a6a43ee35847ec57"
+  },
+  "bukti/kode_asli/fetch_full.py": {
+    "sha256": "7c6075a8fdfdb56087d3d1dbc9e0041661b0b6cad44762cf9ce889f09a942676"
+  },
+  "bukti/kode_asli/flowlab_snapshot.py": {
+    "sha256": "138fe7485fd7af441497fb5c657aff36989983c30614c7c72d3b809cd33eb7e0"
+  },
+  "bukti/kode_asli/inspect_practitioner_returns.py": {
+    "sha256": "b3ec1b4d717a68683cdbfa8efb828915bbcfb7b45c39d27dbe789ed34090764a"
+  },
+  "bukti/kode_asli/plot_recall.py": {
+    "sha256": "6739e2b1b46e49e3c0bdf9d804a8cc6a3cb300b373a5ec1da900c47ea01bd120"
+  },
+  "bukti/kode_asli/prepare_full.py": {
+    "sha256": "303a2517d9d60b0c9760c12e5f8b4cc05c5a726704a0f1dce8ebbcc3f468e7f9"
+  },
+  "bukti/kode_asli/real.py": {
+    "sha256": "c2be6ac6586f37e35a948926b12faaefae407d7177a2b647f2a454be2b1306ae"
+  },
+  "bukti/kode_asli/runner_snapshot.py": {
+    "sha256": "92cc341ea774d17b7bb8a3b23b51dc317b0e085a159eca8109467f8fa66b9c37"
+  },
   "bukti/pengujian_model/daftar_respons.csv": {
     "sha256": "e34b12ee1182c92b8faf4e764f1519760ff8b55aa4313d556d4892fcdfc42a1d"
   },
@@ -161,17 +203,29 @@
   "bukti/pengujian_model/respons/50_respons_api.json": {
     "sha256": "72fc9dd5afa25cbd62b06cb9a2f46d762f45064630e161a82553eb66a003cce2"
   },
+  "bukti/rujukan/fitur_217_jendela.json": {
+    "sha256": "d93c2f162087c8e600b2a9747f6247a4347ac903885693e4e6bc448358a7380a"
+  },
   "bukti/rujukan/fitur_30_kartu_anotasi.json": {
     "sha256": "038f50367670bfef13f49864238c87e7b15447e485982bf3507e22052c1264c8"
   },
-  "bukti/rujukan/jumlah_suara_per_kartu.csv": {
-    "sha256": "b447853b8f901031048e42df2f006e9c80356bb97df20751fd7a6fe251c4da13"
+  "bukti/rujukan/fitur_60_jendela_antara.json": {
+    "sha256": "cd25d366b5127c886afe2041ba86218e24070771c0e2d76e8f5f71a83d9a9900"
+  },
+  "bukti/rujukan/fitur_kandidat_latihan.json": {
+    "sha256": "b603efedf69f49f853b86f481066460fbf19d8b84b82e3ded93c4042cf06c8d1"
+  },
+  "bukti/rujukan/gambar_5_1_recall_per_kelas.png": {
+    "sha256": "ca17cb6a89256b379476f7dbfcd57cf5dbccd9059189d05e1c08959193ae01e3"
+  },
+  "bukti/rujukan/manifest_217_jendela.json": {
+    "sha256": "3400c080814002ecb962d62dd7a8e04b01f27d6618d6704f3e2021cca67e283f"
   },
   "bukti/rujukan/manifest_30_kartu.json": {
     "sha256": "3f2daa803f0633f86a62304550d53d8b0ca56a0444243138c2f50bbf7e1c42f7"
   },
-  "bukti/rujukan/pedoman.txt": {
-    "sha256": "5febcba24f9e4fd1322aaeb1c9f8f00f35d18e4f47951b370dde16e9d1f96e86"
+  "bukti/rujukan/rekap_anotasi_30_kartu.csv": {
+    "sha256": "e9ae0a825ac31de40ca4cbbb318c51ec5f7a573ed11233cdd8b3edc7c838270d"
   },
   "bukti/rujukan/sha256_keluaran.json": {
     "sha256": "27df9f834a45523808b547fd63cff9c2fe2e215737124ced9555a62c7024f384"
@@ -273,5 +327,23 @@
   },
   "data_binance/arsip_latihan/BTCUSDT-aggTrades-2026-10-12.zip.CHECKSUM": {
     "sha256": "2a99f2cb8df0f3550aa54b50ca98ec0a5aed66e612965e92ae2d4ce72deb4de6"
+  },
+  "lembar_kerja/jawaban_A04.xlsx": {
+    "sha256": "83c9487e014a5fe6549aa3f6654c3aa8053322dd34c27de16d13a219aff57e0f"
+  },
+  "lembar_kerja/jawaban_A05.xlsx": {
+    "sha256": "5d1f3dff41b86bab87852ee7e63ffe0cbad9c2592bf575c15a52fd7e7ca21817"
+  },
+  "lembar_kerja/jawaban_A07.xlsx": {
+    "sha256": "3006b4139626da226ae83edba8d9f9f9ee4eb39e5927b07a1c06a176203d1706"
+  },
+  "lembar_kerja/kosong_A04.xlsx": {
+    "sha256": "076055aff5729ee9bb20dbb37735801dd3402cad0c97bf832e6c25826a555a6e"
+  },
+  "lembar_kerja/kosong_A05.xlsx": {
+    "sha256": "aa0fda3d2ad1662c0f722dd946764b757330ef44a35ad197d9b7105b4dfe2416"
+  },
+  "lembar_kerja/kosong_A07.xlsx": {
+    "sha256": "180ddf880c01c4899ba0d3ac59e49e507d0a345ff7730ec5f99fa2b512b202f0"
   }
 }

@@ -1,65 +1,54 @@
-"""Tahap 01 — periksa bahwa semua berkas masukan sama persis dengan yang dipakai penelitian.
+"""Tahap 01 — periksa keutuhan bahan penelitian.
 
-Masukan : manifest_sumber.json (jalur, SHA-256, dan untuk arsip Binance juga tautan unduhnya).
+Asal    : pemeriksaan paket;
+          versi paket yang dipakai 5–12 Desember 2026 untuk menghitung ulang angka naskah
+          (arsip kerja penulis), sebelum penataan 14 Desember 2026.
+Masukan : manifest_sumber.json dan seluruh berkas yang dicatatnya (arsip Binance, bukti, instrumen).
 Keluaran: tidak ada berkas; mencetak jumlah berkas yang cocok dan berhenti bila ada SHA-256 berbeda.
-Opsi    : --unduh-arsip-hilang mengunduh ZIP Binance yang belum ada dari data.binance.vision,
-          lalu memeriksanya sebelum disimpan. Tanpa opsi ini, ZIP yang belum ada hanya dilaporkan.
+Opsi    : --unduh-arsip-hilang mengunduh ZIP Binance yang belum ada dari data.binance.vision lalu memeriksanya.
 Skripsi : Subbab 4.3.1 dan Lampiran A.
 """
 import argparse
-from hashlib import file_digest
-from pathlib import Path
-from shutil import copyfileobj
-from tempfile import NamedTemporaryFile
+import hashlib
 from urllib.request import urlopen
 
 from bantu_umum import PAKET, baca
 
-
-def sha256_berkas(path):
-    with path.open("rb") as stream:
-        return file_digest(stream, "sha256").hexdigest()
-
-
-def unduh(path, url, harapan):
-    """Unduh ke berkas sementara, periksa SHA-256, baru pindahkan ke tempatnya."""
-    path.parent.mkdir(parents=True, exist_ok=True)
-    with NamedTemporaryFile(dir=path.parent, suffix=".unduhan", delete=False) as stream:
-        sementara = Path(stream.name)
-    try:
-        with urlopen(url, timeout=120) as response, sementara.open("wb") as stream:
-            copyfileobj(response, stream, length=1024 * 1024)
-        if sha256_berkas(sementara) != harapan:
-            raise ValueError(f"Unduhan tidak sama dengan arsip penelitian: {path.name}")
-        sementara.replace(path)
-    finally:
-        sementara.unlink(missing_ok=True)
-
+def get_url(path):
+    nama = path.name
+    tipe = "15m" if "-15m-" in nama else "aggTrades"
+    direktori = "klines/BTCUSDT/15m" if tipe == "15m" else "aggTrades/BTCUSDT"
+    return f"https://data.binance.vision/data/spot/daily/{direktori}/{nama}"
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--unduh-arsip-hilang", action="store_true")
     args = parser.parse_args()
-    daftar = baca(PAKET / "manifest_sumber.json")
-    cocok, belum_diunduh = 0, []
-    for jalur, item in daftar.items():
-        path = PAKET / jalur
-        if not path.is_file() and "url" in item:
-            if not args.unduh_arsip_hilang:
-                belum_diunduh.append(jalur)
-                continue
-            print(f"Mengunduh {path.name} …", flush=True)
-            unduh(path, item["url"], item["sha256"])
+    entries = baca(PAKET / "manifest_sumber.json")
+    lewati = 0
+    for key, entry in entries.items():
+        path = PAKET / key
+        # Salinan publik tidak memuat ZIP Binance (unduh dengan --unduh-arsip-hilang) dan bukti uji API.
+        dikecualikan = key.startswith(("data_binance/", "bukti/endpoint_"))
+        if not path.exists() and not args.unduh_arsip_hilang and dikecualikan:
+            lewati += 1
+            continue
+        if not path.exists() and args.unduh_arsip_hilang and key.startswith("data_binance/"):
+            with urlopen(get_url(path), timeout=120) as response:
+                content = response.read()
+            if hashlib.sha256(content).hexdigest() != entry["sha256"]:
+                raise ValueError(f"Unduhan tidak cocok dengan arsip penelitian: {key}")
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(content)
         if not path.is_file():
-            raise FileNotFoundError(f"Berkas masukan tidak ada: {jalur}")
-        if sha256_berkas(path) != item["sha256"]:
-            raise ValueError(f"SHA-256 tidak cocok: {jalur}")
-        cocok += 1
-    print(f"{cocok} berkas masukan cocok dengan manifest_sumber.json.")
-    if belum_diunduh:
-        print(f"{len(belum_diunduh)} arsip Binance belum diunduh; tahap 03–05 memakai kartu dari bukti/rujukan. "
-              "Jalankan dengan --dari-arsip untuk mengunduh dan membentuk ulang kartu.")
-
+            raise FileNotFoundError(key)
+        with path.open("rb") as source:
+            digest = hashlib.file_digest(source, "sha256").hexdigest()
+        if digest != entry["sha256"]:
+            raise ValueError(f"SHA-256 tidak cocok: {key}")
+    print(f"{len(entries) - lewati} berkas sumber lolos SHA-256; "
+          f"{lewati} berkas tidak tersedia di salinan ini.")
 
 if __name__ == "__main__":
     main()
+

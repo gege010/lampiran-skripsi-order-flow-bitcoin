@@ -1,24 +1,61 @@
-"""Tahap 07 — label mayoritas dan Fleiss' Kappa dari jumlah suara tiga praktisi per kartu.
+"""Tahap 07 — rekap jawaban tiga praktisi, label mayoritas, dan Fleiss' Kappa.
 
-Masukan : bukti/rujukan/jumlah_suara_per_kartu.csv (diturunkan dan diperiksa tahap 06b dari lembar
-          jawaban) dan fitur_30_kartu_anotasi.json dari tahap 05 (urutan ID).
-Keluaran: rekap_anotasi_30_kartu.csv (suara, label mayoritas, suara bulat), ringkasan_anotasi.json,
-          dan tabel_5_1_fleiss_kappa.csv (Kappa 761/881 ≈ 0,864).
-Skripsi : Subbab 4.4.4–4.4.5, Algoritme 4.1, Tabel 5.1, Tabel B.1.
+Asal    : skrip penghitungan Kappa 24 November 2026 tidak tersimpan;
+          ini versi paket yang dipakai 5–12 Desember 2026 untuk menghitung ulang angka naskah
+          (arsip kerja penulis), sebelum penataan 14 Desember 2026.
+          Baris Kappa hanya dipecah agar sama dengan Algoritme 4.1.
+Masukan : lembar_kerja/jawaban_A04/A05/A07.xlsx dan fitur_30_kartu_anotasi.json.
+Keluaran: rekap_anotasi_30_kartu.csv (suara per kelas dan label mayoritas) dan ringkasan_anotasi.json
+          (Kappa 761/881 ≈ 0,864).
+Skripsi : Subbab 4.4.4–4.4.5, Algoritme 4.1, Subbab 5.1.2, Tabel B.1.
 """
-from collections import Counter
 import csv
+from collections import Counter
 from fractions import Fraction
+from bantu_umum import PAKET, RUJUKAN, HASIL, baca, simpan
+from bantu_baca_xlsx import read_book
 
-from bantu_umum import HASIL, LABELS, RUJUKAN, baca, cocok_json, simpan
+PRAKTISI={"A04":"Jordan","A05":"Gambit","A07":"Se7en"}
 
-
-def fleiss_kappa(per_kartu):
-    """Fleiss' Kappa tiga penilai sebagai pecahan eksak; per_kartu berisi satu Counter {kelas: suara} per kartu.
-
-    Baris perhitungan sama dengan Algoritme 4.1 skripsi. Mengembalikan (kappa, kesepakatan teramati P̄,
-    kesepakatan harapan P̄e).
-    """
+def main():
+    layout=baca(HASIL/"fitur_30_kartu_anotasi.json")
+    ids=[d["id"] for d in layout]
+    book={}
+    for kode,nama in PRAKTISI.items():
+        path=PAKET/"lembar_kerja"/f"jawaban_{kode}.xlsx"
+        annotation = next(s for s in read_book(path) if s["sheet"]=="Anotasi")
+        book[nama]={ref:val for row in annotation["rows"] for ref,val in row["cells"].items()}
+    rows=[]
+    per_kartu=[]
+    for i,id_kartu in enumerate(ids):
+        row={"ID":id_kartu}
+        for nama, cells in book.items():
+            if cells[f"A{4+26*i}"].split(" · ")[0]!=id_kartu:
+                raise ValueError(f"Urutan ID tidak sesuai: {nama}, {id_kartu}")
+            vote=cells[f"A{28+26*i}"].strip().capitalize()
+            if vote not in ("Akumulasi","Distribusi","Netral"):
+                raise ValueError(f"Kategori tidak cocok dengan rekap penelitian: {id_kartu}")
+            row[nama]=vote
+            row[f"Alasan {nama}"]=" ".join(cells[f"C{28+26*i}"].split())
+        votes=Counter(row[n] for n in book)
+        label,agreement=votes.most_common(1)[0]
+        if agreement<2:
+            raise ValueError(f"Mayoritas tidak tersedia: {id_kartu}")
+        row["Kandidat label mayoritas"]=label
+        per_kartu.append(votes)
+        rows.append(row)
+    reference=RUJUKAN/"rekap_anotasi_30_kartu.csv"
+    with reference.open(encoding="utf-8-sig",newline="") as stream:
+        table=csv.DictReader(stream)
+        fields=table.fieldnames
+        expected=[{key:" ".join(val.split()) for key,val in row.items()} for row in table]
+    if rows!=expected:
+        raise ValueError("Label, alasan, atau mayoritas tidak cocok dengan rekap historis.")
+    with (HASIL/"rekap_anotasi_30_kartu.csv").open("w",encoding="utf-8",newline="") as stream:
+        writer=csv.DictWriter(stream,fieldnames=fields)
+        writer.writeheader()
+        writer.writerows(rows)
+    # Fleiss' Kappa (Algoritme 4.1): kesepakatan teramati, kesepakatan harapan, lalu kappa.
     counts = sum(per_kartu, Counter())
     total = sum(counts.values())
     observed = sum(
@@ -29,49 +66,14 @@ def fleiss_kappa(per_kartu):
         Fraction(n, total)**2 for n in counts.values()
     )
     kappa = (observed - expected_agreement) / (1 - expected_agreement)
-    return kappa, observed, expected_agreement
-
-
-def main():
-    with (RUJUKAN / "jumlah_suara_per_kartu.csv").open(encoding="utf-8", newline="") as stream:
-        source = list(csv.DictReader(stream))
-    ids = [card["id"] for card in baca(HASIL / "fitur_30_kartu_anotasi.json")]
-    if ids != [row["ID"] for row in source] or len(ids) != 30 or len(set(ids)) != 30:
-        raise ValueError("ID rekap dan fitur 30 kartu berbeda.")
-
-    semua_suara = []
-    majorities = Counter()
-    cards = []
-    for row in source:
-        votes = Counter({label: int(row[label]) for label in LABELS})
-        label, count = votes.most_common(1)[0]
-        if min(votes.values()) < 0 or sum(votes.values()) != 3 or count < 2:
-            raise ValueError(f"Jumlah suara atau mayoritas tidak sah pada {row['ID']}.")
-        semua_suara.append(votes)
-        majorities[label.capitalize()] += 1
-        cards.append((row["ID"], *(votes[label] for label in LABELS), label, int(count == 3)))
-
-    kappa, observed, expected = fleiss_kappa(semua_suara)
-    total = sum(sum(s.values()) for s in semua_suara)
-    with (HASIL / "rekap_anotasi_30_kartu.csv").open("w", encoding="utf-8", newline="") as stream:
-        writer = csv.writer(stream, lineterminator="\n")
-        writer.writerow(("ID", *LABELS, "label_mayoritas", "suara_bulat"))
-        writer.writerows(cards)
-    simpan(HASIL / "ringkasan_anotasi.json", {
-        "kartu": len(cards), "suara": total, "bulat": sum(row[-1] for row in cards),
-        "kelas_mayoritas": majorities, "fleiss_kappa": float(kappa), "pecahan": str(kappa),
-    })
-    cocok_json("ringkasan_anotasi.json")
-    with (HASIL / "tabel_5_1_fleiss_kappa.csv").open("w", encoding="utf-8", newline="") as stream:
-        writer = csv.writer(stream, lineterminator="\n")
-        writer.writerow(("ukuran", "nilai"))
-        writer.writerows((
-            ("jumlah_kartu", len(cards)), ("jumlah_penilai", 3), ("jumlah_suara", total),
-            ("kesepakatan_teramati", float(observed)), ("kesepakatan_harapan", float(expected)),
-            ("fleiss_kappa", float(kappa)),
-        ))
-    print(f"Fleiss' Kappa = {kappa} ({float(kappa):.3f}).")
-
+    if kappa!=Fraction(761,881):
+        raise ValueError("Fleiss' Kappa berbeda dari hasil penelitian.")
+    simpan(HASIL/"ringkasan_anotasi.json",{
+        "kartu":len(rows),"suara":total,"bulat":sum(len(x)==1 for x in per_kartu),
+        "kelas_mayoritas":Counter(r["Kandidat label mayoritas"] for r in rows),
+        "fleiss_kappa":float(kappa),"pecahan":str(kappa)})
+    print(f"Anotasi: {total} label dan alasan cocok, Fleiss' Kappa {kappa}.")
 
 if __name__ == "__main__":
     main()
+

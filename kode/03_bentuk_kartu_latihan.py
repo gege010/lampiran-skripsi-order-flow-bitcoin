@@ -1,5 +1,7 @@
 """Tahap 03 — bentuk kandidat kartu latihan R01–R05 dari transaksi 12 Oktober 2026.
 
+Asal    : skrip yang dijalankan saat penelitian (bukti/kode_asli/real.py); hanya lokasi berkas dan
+          pencocokan keluaran dengan arsip yang disesuaikan.
 Masukan : data_binance/arsip_latihan (aggTrades; kline 15 menit dipakai sebagai pemeriksa).
 Keluaran: fitur_kandidat_latihan.json, dicocokkan dengan arsip. Lembar kerja memakai R01–R04.
 Skripsi : Subbab 4.3.1 dan 4.4.1.

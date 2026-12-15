@@ -8,6 +8,6 @@ Fitur transaksi yang dibagikan di repositori ini diatribusikan kepada Binance Vi
 
 ## Anotasi dan respons model
 
-Jumlah suara per kelas disajikan menurut ID kartu di [bukti/rujukan/jumlah_suara_per_kartu.csv](bukti/rujukan/jumlah_suara_per_kartu.csv). Data ini menjadi masukan penghitungan kesepakatan, label mayoritas, dan subset suara bulat. Lembar kerja praktisi tidak dipublikasikan. Di paket penelitian lengkap, tahap 06b membuktikan bahwa berkas ini dan [pedoman.txt](bukti/rujukan/pedoman.txt) sama dengan isi lembar kerja.
+Lembar kerja kosong dan lembar jawaban tiga praktisi ada di [lembar_kerja](lembar_kerja). Praktisi ditulis dengan nama panggilan (A04 Jordan, A05 Gambit, A07 Se7en); nama lengkap tidak dicantumkan. Rekap jawaban dan alasan per kartu ada di [bukti/rujukan/rekap_anotasi_30_kartu.csv](bukti/rujukan/rekap_anotasi_30_kartu.csv). Tahap 07 membaca lembar jawaban, mencocokkannya dengan rekap tersebut, lalu menghitung label mayoritas dan Fleiss' Kappa.
 
 Arsip DeepInfra memuat bagian respons yang dipakai untuk penghitungan: status, model, alasan penghentian, teks jawaban, dan statistik penggunaan. Label dinilai terhadap suara mayoritas pada 25 kartu target. Organisasi data dan cara menjalankan kode dijelaskan di [README](README.md).

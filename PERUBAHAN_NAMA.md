@@ -1,4 +1,25 @@
-# Perubahan nama — penataan 14 Desember 2026
+# Perubahan nama dan kode
+
+## Pemulihan kode yang dijalankan — 15 Desember 2026
+
+Penataan 14 Desember 2026 menulis ulang sebagian kode. Atas permintaan pengguna, isi folder `kode/` dikembalikan ke kode yang benar-benar dijalankan dan hanya dirapikan. Nama folder dan nama berkas yang mudah dibaca tetap dipakai. Nama panggilan praktisi (Jordan, Gambit, Se7en) boleh muncul di artefak, sehingga kode tidak lagi memakai berkas versi samaran.
+
+| Penataan 14 Desember | Sekarang | Sumber isi |
+|---|---|---|
+| `08_susun_prompt_berpasangan.py` dan `09_kirim_ke_model.py` | `08_susun_dan_kirim_permintaan.py` | `bukti/kode_asli/runner_snapshot.py` (24 November 2026) |
+| `10_evaluasi_respons_tersimpan.py` | `09_evaluasi_respons_tersimpan.py` | Versi paket 5–12 Desember (`10_evaluasi_respons_tersimpan.py`) |
+| `12_analisis_tambahan.py` | `10_analisis_tambahan.py` | Versi paket 10–12 Desember (`12_analisis_tambahan.py`) |
+| `11_buat_grafik_bab5.py` | `11_buat_grafik_bab5.py` (nama tetap) | `plot_recall.py` dan `buat_grafik_k3.py` Revisi 55 |
+| `01`, `02`, `06b`, `07` (ditulis ulang) | nama tetap | Versi paket 5–12 Desember |
+| `bantu_baca_xlsx.py` (`baca_workbook`) | nama tetap, fungsi `read_book` | `inspect_practitioner_returns.py` |
+| fungsi flowlab di `bantu_umum.py`, tahap 02, dan 09 | `bantu_eksperimen.py` (tahap 08 mengimpornya dengan alias `flowlab`) | `bukti/kode_asli/flowlab_snapshot.py` |
+| `telusuri_kartu.py`, `uji/uji_fungsi_utama.py` | dihapus | Ditambahkan pada penataan 14 Desember dan bukan bagian dari penelitian; salinannya ada di `tmp/cadangan_kode_2026-12-15/` |
+| `bukti/rujukan/pedoman.txt`, `jumlah_suara_per_kartu.csv` | dihapus | Versi tanpa nama panggilan yang tidak lagi dipakai kode |
+| `…/kirim_ulang/<tanggal_jam>/` | `…/runs/<run>/` | Susunan run asli skrip pengiriman (`preflight.json`, `NN_response.json`) |
+
+Nama CSV tahap 09 kembali ke penomoran tabel lama (`tabel_5_1_ringkasan_kinerja.csv`, dan seterusnya). Tabel C.1 dibaca dari `laporan_hasil.md`. Daftar isi respons ada di `bukti/pengujian_model/daftar_respons.csv`.
+
+## Penataan 14 Desember 2026
 
 Penataan ini membuat nama folder dan kode lebih mudah dibaca. Isi setiap berkas data dan bukti tidak berubah: SHA-256-nya tetap, dan hanya jalurnya yang berganti di `manifest_sumber.json`. Dokumen lama di luar folder ini (catatan revisi, audit, log hasil lama) masih memakai nama di kolom kiri.
 

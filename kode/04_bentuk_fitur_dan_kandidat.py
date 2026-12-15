@@ -1,5 +1,7 @@
 """Tahap 04 — agregasi transaksi per menit dan bentuk 217 jendela kandidat.
 
+Asal    : skrip yang dijalankan saat penelitian (bukti/kode_asli/prepare_full.py); hanya lokasi berkas
+          dan pencocokan keluaran dengan arsip yang disesuaikan.
 Masukan : data_binance/arsip_harian (ZIP aggTrades 15–16 dan 20–29 Oktober 2026).
 Keluaran: fitur_217_jendela.json dan manifest_217_jendela.json, dicocokkan dengan arsip.
           Isinya dua kelompok yang diundi dengan satu pembangkit acak (seed 20261112):

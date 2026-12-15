@@ -30,9 +30,8 @@ TAHAP = {
     "03": "03_bentuk_kartu_latihan.py", "04": "04_bentuk_fitur_dan_kandidat.py",
     "05": "05_pilih_30_kartu_anotasi.py", "06a": "06a_buat_lembar_kerja.mjs",
     "06b": "06b_periksa_lembar_kerja.py", "07": "07_rekap_label_praktisi.py",
-    "08": "08_susun_prompt_berpasangan.py", "09": "09_kirim_ke_model.py",
-    "10": "10_evaluasi_respons_tersimpan.py", "11": "11_buat_grafik_bab5.py",
-    "12": "12_analisis_tambahan.py",
+    "08": "08_susun_dan_kirim_permintaan.py", "09": "09_evaluasi_respons_tersimpan.py",
+    "10": "10_analisis_tambahan.py", "11": "11_buat_grafik_bab5.py",
 }
 
 
@@ -53,6 +52,8 @@ def folder_baru():
 
 
 def main():
+    # Ringkasan memuat karakter non-ASCII; pastikan tetap tercetak bila keluaran diarahkan ke berkas.
+    sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--dari-arsip", action="store_true", help="Unduh arsip Binance yang belum ada dan bentuk ulang kartu.")
     ap.add_argument("--grafik", action="store_true", help="Buat Gambar 5.1–5.3 dengan Matplotlib.")
@@ -91,11 +92,13 @@ def main():
         def tahap(kode, *opsi, python=sys.executable):
             jalankan(f"Tahap {kode} · {TAHAP[kode]}", [python, str(KODE / TAHAP[kode]), *opsi])
 
-        if (PAKET / "uji").is_dir():
-            jalankan("Uji fungsi utama (uji/)", [sys.executable, "-m", "unittest", "discover", "-s", "uji",
-                                                  "-p", "uji_*.py"], cwd=PAKET)
         tahap("01", *(["--unduh-arsip-hilang"] if args.dari_arsip else []))
-        tahap("02")
+        if (PAKET / "bukti" / "endpoint_lengkap").is_dir():
+            tahap("02")
+        else:
+            pesan = "\n=== Tahap 02 dilewati ===\nBukti uji API Binance (bukti/endpoint_*) tidak disertakan pada salinan ini.\n"
+            print(pesan, flush=True)
+            log.write(pesan)
         if arsip_binance_lengkap():
             tahap("03")
             tahap("04")
@@ -111,15 +114,15 @@ def main():
         if args.bangun_lembar_kerja:
             jalankan(f"Tahap 06a · {TAHAP['06a']}", [args.node, str(KODE / TAHAP["06a"])])
         tahap("06b", *(["--bandingkan-rekonstruksi"] if args.bangun_lembar_kerja else []))
-        for kode in ("07", "08", "10", "12"):
+        for kode in ("07", "08", "09", "10"):
             tahap(kode)
         if args.grafik:
             tahap("11", python=args.python_grafik)
         laporan = [folder / "laporan_hasil.md"]
         if args.kirim_ulang:
-            tahap("09", "--kirim-ke-deepinfra")
-            run = sorted((folder / "kirim_ulang").iterdir())[-1]
-            tahap("10", "--run-baru", str(run))
+            tahap("08", "--kirim-ke-deepinfra")
+            run = sorted((folder / "runs").iterdir())[-1]
+            tahap("09", "--run-baru", str(run))
             laporan.append(run / "evaluasi" / "laporan_hasil.md")
         log.write("\nAlur selesai.\n")
 

@@ -1,7 +1,9 @@
-"""Tahap 12 — analisis tambahan Bab 4–5 tanpa pemanggilan API.
+"""Tahap 10 — analisis tambahan Bab 4–5 tanpa pemanggilan API.
 
-Masukan : keluaran tahap 05, 07, dan 10 di folder hasil yang sama; arsip harian 20–29 Oktober 2026
-          untuk bagian strata (dilewati bila arsip belum diunduh dengan --dari-arsip).
+Asal    : skrip yang dipakai sejak analisis tambahan Revisi 47 (10 Desember 2026) untuk angka Gambar 4.4,
+          interval Wilson, Tabel 5.8, dan McNemar pembacaan langsung; hanya lokasi berkas yang disesuaikan.
+Masukan : keluaran tahap 05, 07, dan 09 di folder hasil yang sama; arsip harian 20–29 Oktober 2026
+          untuk bagian strata (dilewati bila arsip tidak ada).
 Keluaran: analisis_tambahan.json (interval Wilson, biaya per klasifikasi benar, McNemar pembacaan
           langsung), tabel_5_8_aturan_tertulis.csv dan aturan_tertulis_per_kartu.json (kriteria
           Tabel 4.5 diterapkan mekanis), strata_190_jendela.json (Gambar 4.4).
@@ -101,7 +103,9 @@ def strata_190():
 def main():
     kartu = baca(HASIL / "fitur_30_kartu_anotasi.json")
     with (HASIL / "rekap_anotasi_30_kartu.csv").open(encoding="utf-8", newline="") as f:
-        mayoritas = {r["ID"]: r["label_mayoritas"] for r in csv.DictReader(f)}
+        # Paket lokal memakai kolom "Kandidat label mayoritas"; lampiran publik memakai "label_mayoritas".
+        mayoritas = {r["ID"]: (r.get("Kandidat label mayoritas") or r["label_mayoritas"]).lower()
+                     for r in csv.DictReader(f)}
     normal = {(r["id"], r["strategy"]): r["label_normalized"] for r in baca(HASIL / "hasil_parser_normalisasi.json")}
     langsung = {(r["id"], r["strategy"]): r["prediction"] for r in baca(HASIL / "hasil_parser_ketat.json")}
     ringkasan = baca(HASIL / "ringkasan_pengujian.json")["kinerja"]
@@ -147,7 +151,7 @@ def main():
                    [{"id": i, "label_mayoritas": mayoritas[i], "hasil_aturan": hasil[i],
                      "zero": normal.get((i, "zero")), "five": normal.get((i, "five"))} for i in sorted(hasil)])
     with (HASIL / "tabel_5_8_aturan_tertulis.csv").open("w", encoding="utf-8", newline="") as f:
-        csv.writer(f, lineterminator="\n").writerows([("Ukuran", "Hasil"), *baris_tabel])
+        csv.writer(f).writerows([("Ukuran", "Hasil"), *baris_tabel])
 
     strata = strata_190()
     if strata is None:
