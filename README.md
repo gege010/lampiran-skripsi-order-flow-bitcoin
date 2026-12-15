@@ -22,8 +22,8 @@ Alur selesai; semua tahap cocok dengan hasil penelitian.
   Fleiss' Kappa      : 761/881 ≈ 0.864
   Akurasi zero-shot  : 15/25    five-shot: 18/25
   McNemar (dua sisi) : p = 65/128 ≈ 0.508
-Folder hasil: ...\hasil_pengujian\2026-12-15_08-29-49
-Baca ringkasan: ...\hasil_pengujian\2026-12-15_08-29-49\laporan_hasil.md
+Folder hasil: ...\hasil_pengujian\2026-12-15_08-47-51
+Baca ringkasan: ...\hasil_pengujian\2026-12-15_08-47-51\laporan_hasil.md
 ```
 
 Mulailah membaca dari `laporan_hasil.md`. Berkas itu merangkum akurasi, token, biaya, hasil uji McNemar beserta artinya, dan jawaban untuk setiap kartu.

@@ -22,10 +22,12 @@ Catatan terbaru ada di atas. Jalur `eksperimen/`, `output/`, dan `tools/` pada c
 Baris Algoritme 4.1 (tahap 07), Algoritme 4.2 baris 1–23 (tahap 08), dan Algoritme 4.3 (tahap 09) kini terdapat pada kode. Pernyataannya sama dengan sumber; hanya pemenggalan barisnya yang mengikuti naskah.
 
 **Uji jalan.**
-- `python jalankan_alur_penelitian.py` (Python 3.11.6) lulus ([log](hasil_pengujian/2026-12-15_08-29-49/log_pengujian.txt)): 180 berkas cocok dengan manifest; 11 keluaran cocok dengan `sha256_keluaran.json`; Kappa 761/881; 15/25 dan 18/25; *p* = 65/128; analisis tambahan cocok dengan angka naskah.
+- `python jalankan_alur_penelitian.py` (Python 3.11.6) lulus ([log](hasil_pengujian/2026-12-15_08-47-51/log_pengujian.txt)): 182 berkas cocok dengan manifest; 11 keluaran cocok dengan `sha256_keluaran.json`; Kappa 761/881; 15/25 dan 18/25; *p* = 65/128; analisis tambahan cocok dengan angka naskah.
 - Tahap 08 menyusun 50 permintaan yang identik dengan `preflight.json` 24 November. Pedoman dibaca dari `lembar_kerja/kosong_A04.xlsx`, seperti pada skrip asli.
 - Tahap 11 dengan Python 3.13.5 dan Matplotlib 3.10.0 menghasilkan Gambar 5.1–5.3 yang identik piksel dengan gambar di naskah.
 - `09_evaluasi_respons_tersimpan.py --run-baru` diuji pada salinan 50 respons arsip yang disusun seperti run asli. Hasilnya 15/25, 18/25, dan *p* = 65/128. Tidak ada pemanggilan API.
+
+**Uji unit pustaka flowlab.** Sepuluh uji di `bukti/kode_asli/test_flowlab.py` (berkas 15 Oktober 2026, dirujuk Tabel 4.11 untuk uji 4 November 2026) dijalankan ulang terhadap `flowlab_snapshot.py` 24 November dengan `python -m unittest` (Python 3.11.6). Pustaka disalin sebagai `flowlab.py` di samping folder uji, sesuai baris impor berkas uji. Hasilnya: 10 uji lulus.
 
 **Yang tidak lagi ada.** Ada 13 uji fungsi (`uji/`) dan `telusuri_kartu.py` yang ditambahkan pada penataan 14 Desember. Keduanya bukan bagian dari penelitian, jadi tidak disertakan. Pemeriksaan hasil tetap dilakukan setiap tahap terhadap arsip.
 

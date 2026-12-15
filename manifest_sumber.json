@@ -41,6 +41,9 @@
   "bukti/kode_asli/runner_snapshot.py": {
     "sha256": "92cc341ea774d17b7bb8a3b23b51dc317b0e085a159eca8109467f8fa66b9c37"
   },
+  "bukti/kode_asli/test_flowlab.py": {
+    "sha256": "de5067d1bb0861b6ce1b0f7123a336b8207378ddfaf111a90fd0fc9ff24cc15b"
+  },
   "bukti/pengujian_model/daftar_respons.csv": {
     "sha256": "e34b12ee1182c92b8faf4e764f1519760ff8b55aa4313d556d4892fcdfc42a1d"
   },

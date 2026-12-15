@@ -42,6 +42,7 @@ Kode di `kode/` adalah kode yang dijalankan dalam penelitian. Kode itu hanya dir
 | `bantu_baca_xlsx.py` | `read_book` pada [`inspect_practitioner_returns.py`](bukti/kode_asli/inspect_practitioner_returns.py) | Oktober–November 2026 |
 | 11 | [`plot_recall.py`](bukti/kode_asli/plot_recall.py) (Gambar 5.1) dan [`buat_grafik_k3.py`](bukti/kode_asli/buat_grafik_k3.py) (Gambar 5.2–5.3) | 4 dan 12 Desember 2026 |
 | 07, 09 | Versi paket 5–12 Desember 2026. Skrip penghitungan Kappa dan pembacaan label yang dipakai pada 24 November 2026 tidak tersimpan; hasilnya tersimpan sebagai [`rekap_anotasi_30_kartu.csv`](bukti/rujukan/rekap_anotasi_30_kartu.csv) dan [`hasil_parser_normalisasi.json`](bukti/pengujian_model/hasil_parser_normalisasi.json) (salinan identik `results_format_sensitivity.json` dari folder run 24 November). Keluaran kedua tahap ini cocok dengan kedua berkas tersebut. | sejak 5 Desember 2026 |
+| Uji unit (Tabel 4.11) | [`test_flowlab.py`](bukti/kode_asli/test_flowlab.py), sepuluh uji untuk pustaka flowlab (kini `bantu_eksperimen.py`) dengan data buatan | 15 Oktober–4 November 2026 |
 | 01, 02, 06b, 10 | Versi paket 5–12 Desember 2026 (pemeriksaan paket; tahap 10 adalah analisis tambahan Revisi 47) | sejak 5 atau 10 Desember 2026 |
 
 Letak baris algoritme pada kode:
